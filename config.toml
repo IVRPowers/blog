@@ -30,3 +30,10 @@ theme = "hugo-theme-bleak"
     linkedin = "https://www.linkedin.com/company/ivrpowers"
     gplus = "https://plus.google.com/110474380379482164317/"
     #gravatarHash = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+  [params.organization]
+    name = "Interactive Powers"
+    url = "https://interactivepowers.com/"
+    linkedin = "https://www.linkedin.com/company/ivrpowers"
+    logo = "/images/intpowers-logo-512.png"
+    twitter = "ivrpowers"

@@ -9,6 +9,8 @@
         <meta property="og:title" content="{{ if and (ne .Title "") (ne .Title "Posts") }} {{ .Title }} &middot; {{ .Site.Title }} {{ else }} {{ .Site.Title }} {{ end }}" />
         <meta property="og:site_name" content="{{ .Site.Title }}" />
         <meta property="og:url" content="{{ .Permalink }}" />
+    {{ with .Description }}<meta property="og:description" content="{{ . }}" />{{ end }}
+    {{ with .Params.image }}<meta property="og:image" content="{{ absURL . }}" />{{ end }}
 
     {{ if .IsPage }}
         <meta property="og:type" content="article" />
@@ -16,9 +18,10 @@
         {{ range .Params.tags }}<meta property="og:article:tag" content="{{ . }}" />
         {{ end }}
 
-        <meta name="twitter:card" content="summary" />
-        <meta name="twitter:site" content="@{{ .Site.Params.author.twitter }}" />
-        <meta name="twitter:creator" content="@{{ .Site.Params.author.twitter }}" />
+        <meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}" />
+        <meta name="twitter:site" content="@{{ .Site.Params.organization.twitter }}" />
+        <meta name="twitter:creator" content="@{{ .Site.Params.organization.twitter }}" />
+    {{ with .Params.image }}<meta name="twitter:image" content="{{ absURL . }}" />{{ end }}
         <meta name="twitter:title" content="{{ .Title }}" />
         <meta name="twitter:description" content="{{ .Description }}" />
         <meta name="twitter:url" content="{{ .Permalink }}" />
@@ -78,14 +81,15 @@
         "headline": "{{ .Title | safeJS}}",
         "description": "{{ printf "%s" .Description }}",
         "author": {
-            "@type": "Person",
-            "name": "{{ .Site.Params.author.firstName }} {{ .Site.Params.author.lastName }}",
-            "url": "http://profiles.google.com/{{ .Site.Params.author.gplus }}?rel=author",
-            "image": {
+            "@type": "Organization",
+            "name": "{{ .Site.Params.organization.name }}",
+            "url": "{{ .Site.Params.organization.url }}",
+            "sameAs": ["{{ .Site.Params.organization.linkedin }}"],
+            "logo": {
               "@type": "ImageObject",
-              "url": "https:{{ .Site.Params.author.image }}",
-              "height": 80,
-              "width": 80
+              "url": "{{ absURL .Site.Params.organization.logo }}",
+              "height": 512,
+              "width": 512
             }
         },
         "publisher": {
@@ -95,9 +99,9 @@
           "url": "{{ .Site.BaseURL }}",
           "logo": {
             "@type": "ImageObject",
-            "url": "https:{{ .Site.Params.author.image }}",
-            "height": 80,
-            "width": 80
+            "url": "{{ absURL .Site.Params.organization.logo }}",
+            "height": 512,
+            "width": 512
           }
         },
         {{ if .Params.image }}"image": {
@@ -108,9 +112,9 @@
         },{{ else }}
         "image": {
           "@type": "ImageObject",
-          "url": "{{ .Site.Params.author.image }}",
-          "height": 80,
-          "width": 80
+          "url": "{{ absURL .Site.Params.organization.logo }}",
+          "height": 512,
+          "width": 512
         },{{ end }}
         "datePublished": "{{ .Date.Format "2006-01-02" }}",
         "dateModified": "{{ .Lastmod.Format "2006-01-02" }}",
