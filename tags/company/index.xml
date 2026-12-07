@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>company on Blog</title>
+    <link>https://blog.ivrpowers.com/tags/company/</link>
+    <description>Recent content in company on Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 -0600</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/company/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About Interactive Powers</title>
+      <link>https://blog.ivrpowers.com/post/general/about-interactive-powers/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/general/about-interactive-powers/</guid>
+      <description>Photo source: Interactive Powers About Interactive Powers We help organizations put the right expert in front of the customer, wherever each of them is.
+What we build Our platforms bring real-time voice and video into contact centers and points of service:
+✅ Video RTC: video calling for customer service, integrated with the contact center, including Genesys Cloud as a Genesys AppFoundry partner. ✅ Web ACD: queues and routing for voice and video agents.</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -6,11 +6,29 @@
     <description>Recent content in Tags on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:30:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 -0600</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>brand</title>
+      <link>https://blog.ivrpowers.com/tags/brand/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/brand/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>company</title>
+      <link>https://blog.ivrpowers.com/tags/company/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/company/</guid>
+      <description></description>
+    </item>
+    
     <item>
       <title>cx</title>
       <link>https://blog.ivrpowers.com/tags/cx/</link>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0200</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/cx/</guid>
       <description></description>
@@ -19,9 +37,45 @@
     <item>
       <title>ivrpowers</title>
       <link>https://blog.ivrpowers.com/tags/ivrpowers/</link>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0200</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/ivrpowers/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>marketing</title>
+      <link>https://blog.ivrpowers.com/tags/marketing/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/marketing/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>phygital</title>
+      <link>https://blog.ivrpowers.com/tags/phygital/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/phygital/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>telepresencia</title>
+      <link>https://blog.ivrpowers.com/tags/telepresencia/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/telepresencia/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>vccaas</title>
+      <link>https://blog.ivrpowers.com/tags/vccaas/</link>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 -0600</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/vccaas/</guid>
       <description></description>
     </item>
     
@@ -31,24 +85,6 @@
       <pubDate>Tue, 01 Dec 2026 16:30:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/kiosk/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>phygital</title>
-      <link>https://blog.ivrpowers.com/tags/phygital/</link>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/phygital/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>telepresencia</title>
-      <link>https://blog.ivrpowers.com/tags/telepresencia/</link>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/telepresencia/</guid>
       <description></description>
     </item>
     
@@ -229,15 +265,6 @@
       <pubDate>Thu, 05 Nov 2026 09:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/contactcenter/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>vccaas</title>
-      <link>https://blog.ivrpowers.com/tags/vccaas/</link>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/vccaas/</guid>
       <description></description>
     </item>
     
@@ -472,15 +499,6 @@
       <pubDate>Fri, 10 Jul 2026 09:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/changelog/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>marketing</title>
-      <link>https://blog.ivrpowers.com/tags/marketing/</link>
-      <pubDate>Wed, 31 Dec 2025 12:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/marketing/</guid>
       <description></description>
     </item>
     
@@ -1066,15 +1084,6 @@
       <pubDate>Sat, 01 Feb 2020 14:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/microsoft/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>brand</title>
-      <link>https://blog.ivrpowers.com/tags/brand/</link>
-      <pubDate>Thu, 30 Jan 2020 20:40:07 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/brand/</guid>
       <description></description>
     </item>
     
