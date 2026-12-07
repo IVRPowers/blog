@@ -4,7 +4,7 @@ date = "2026-11-09T16:30:00+02:00"
 draft = false
 tags = ["automation","ai","customerservice","webacd","cx","ivrpowers"]
 title = "Charging Is Automatic. Refunding Isn't."
-description = "CX Trends"
+description = "Instant to charge, slow to refund: the asymmetry of automated service"
 image = "/postimages/trends/charging-is-automatic-refunding-isnt.webp"
 comments = true
 +++

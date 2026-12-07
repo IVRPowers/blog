@@ -4,7 +4,7 @@ date = "2026-04-11T08:00:00+02:00"
 draft = false
 tags = ["ai","rtc", "cx"]
 title = "Responsible AI implementation: beyond maximalist automation in customer experience (CX)"
-description = "CX Trends"
+description = "Responsible AI in CX means knowing what not to automate"
 image = "/postimages/trends/ivrpowers-slides-03-2026.005.jpeg"
 comments = true
 +++

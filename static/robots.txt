@@ -1,0 +1,16 @@
+# blog.ivrpowers.com — Interactive Powers
+User-agent: *
+Allow: /
+
+# AI crawlers and AI search: explicit access
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://blog.ivrpowers.com/sitemap.xml

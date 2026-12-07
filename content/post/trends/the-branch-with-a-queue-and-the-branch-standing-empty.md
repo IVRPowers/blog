@@ -4,7 +4,7 @@ date = "2026-09-26T09:00:00+02:00"
 draft = false
 tags = ["phygital","telepresencia","vccaas","videortc","webacd","banking","cx","ivrpowers"]
 title = "The Branch With a Queue and the Branch Standing Empty Are the Same Network"
-description = "CX Trends"
+description = "13% leave unserved while 31% of capacity sits idle, in the same network"
 image = "/postimages/trends/network-queue-and-empty-branch.webp"
 comments = true
 +++

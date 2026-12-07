@@ -4,7 +4,7 @@ date = "2026-10-13T16:30:00+02:00"
 draft = false
 tags = ["pwa","webrtc","mobile","ai","cx","ivrpowers"]
 title = "We Don't Want More Apps"
-description = "CX Trends"
+description = "Customers are tired of apps. Progressive Web Apps serve without the store"
 image = "/postimages/trends/we-dont-want-more-apps.webp"
 comments = true
 +++

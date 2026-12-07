@@ -4,7 +4,7 @@ date = "2026-08-30T09:00:00+02:00"
 draft = false
 tags = ["telepresencia","videortc","hospitality","banking","cx","ivrpowers"]
 title = "VIP Service by Video Call: \"Don't Worry, I'll Take Care of It\""
-description = "CX Trends"
+description = "Video calling extends VIP service to every customer, without rationing it"
 image = "/postimages/trends/vip-video-concierge-hotel-lobby.webp"
 comments = true
 +++

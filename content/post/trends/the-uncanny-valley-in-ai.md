@@ -4,7 +4,7 @@ date = "2026-04-08T15:00:00+02:00"
 draft = false
 tags = ["ai","rtc", "cx"]
 title = "The “Uncanny Valley” in AI: overconfidence in LLMs harms customer experience (CX)"
-description = "The Future of CX"
+description = "When chatbots seem almost human, customers stop trusting them"
 image = "/postimages/trends/ivrpowers-slides-03-2026.002.jpeg"
 comments = true
 +++

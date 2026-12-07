@@ -4,7 +4,7 @@ date = "2026-03-19T15:00:00+02:00"
 draft = false
 tags = ["videocall","rtc", "cx"]
 title = "Companies that achieve ROI in CX don't replace humans with bots. They decide when to escalate from one to the other."
-description = "CX Trends"
+description = "CX ROI comes from deciding when to escalate from AI to a human on video"
 image = "/postimages/trends/ivrpowers-slides-01-2026.004.jpeg"
 comments = true
 +++

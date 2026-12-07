@@ -4,7 +4,7 @@ date = "2026-08-10T09:00:00+02:00"
 draft = false
 tags = ["cx","businesscontinuity","whatsapp","customerexperience"]
 title = "What Happens When WhatsApp Goes Down and It's Your Only Channel?"
-description = "CX Trends"
+description = "Why your customer contact can't depend on one channel you don't own"
 image = "/postimages/trends/whatsapp-outage-closed-for-inactivity.webp"
 comments = true
 +++

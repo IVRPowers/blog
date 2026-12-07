@@ -4,7 +4,7 @@ date = "2026-04-05T21:00:00+02:00"
 draft = false
 tags = ["ai","rtc", "cx"]
 title = "Anthropic’s Super Bowl ads: a warning about the limits of AI interactions with customers (CX)"
-description = "CX Trends"
+description = "AI that turns commercial at moments of trust feels like betrayal"
 image = "/postimages/trends/ivrpowers-slides-03-2026.009.jpeg"
 comments = true
 +++

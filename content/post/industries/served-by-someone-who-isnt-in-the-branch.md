@@ -4,7 +4,7 @@ date = "2026-08-29T10:00:00+02:00"
 draft = false
 tags = ["telepresencia","phygital","videortc","webacd","banking","cx","ivrpowers"]
 title = "Served by Someone Who Isn't in the Branch — and Rated as If They Were"
-description = "Banking Use Case"
+description = "Remote advisors rated 9–10/10 with 95% first-contact resolution"
 image = "/postimages/industries/floating-virtual-positions-branch.webp"
 comments = true
 +++

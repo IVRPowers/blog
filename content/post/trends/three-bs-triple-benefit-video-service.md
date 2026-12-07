@@ -4,7 +4,7 @@ date = "2026-10-12T16:30:00+02:00"
 draft = false
 tags = ["phygital","telepresencia","videortc","vccaas","cx","ivrpowers"]
 title = "Good for the Business, the Employee and the Customer: Breaking the Zero-Sum Game of Service"
-description = "CX Trends"
+description = "Video service that benefits the business, the employee and the customer"
 image = "/postimages/trends/three-bs-triple-benefit-video-service.webp"
 comments = true
 +++

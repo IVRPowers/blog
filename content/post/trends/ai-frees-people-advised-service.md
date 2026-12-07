@@ -4,7 +4,7 @@ date = "2026-10-13T09:00:00+02:00"
 draft = false
 tags = ["ai","ih","videortc","telepresencia","cx","retail","ivrpowers"]
 title = "AI Isn't Only for Saving on People. It Frees Them to Add More Value"
-description = "CX Trends"
+description = "AI pays off most when it frees service staff to advise, not just cuts costs"
 image = "/postimages/trends/ai-frees-people-advised-service.webp"
 comments = true
 +++

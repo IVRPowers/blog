@@ -4,7 +4,7 @@ date = "2026-11-04T09:00:00+02:00"
 draft = false
 tags = ["custexp","cx","ai","voicebot","smartivr","ivrpowers"]
 title = "Asking Without Giving Back"
-description = "CX Trends"
+description = "Asking customers for what you don't give back: the asymmetry of treatment"
 image = "/postimages/trends/asking-without-giving-back.webp"
 comments = true
 +++

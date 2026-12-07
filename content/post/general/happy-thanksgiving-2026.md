@@ -4,7 +4,7 @@ date = "2026-11-25T23:00:00-06:00"
 draft = false
 tags = ["thanksgiving","interactivepowers","customers","partners"]
 title = "Happy Thanksgiving from Interactive Powers"
-description = "Company News"
+description = "Thank you to our customers, partners and team"
 image = "/postimages/general/happy-thanksgiving-2026.webp"
 comments = true
 +++

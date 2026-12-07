@@ -4,7 +4,7 @@ date = "2026-08-04T09:00:00+02:00"
 draft = false
 tags = ["contactcenter","telemarketing","compliance","cx"]
 title = "Your Business Number Is Already \"Spam Risk\". New Regulation Won't Fix That"
-description = "Regulation & CX"
+description = "Most calls are flagged as spam. A 400 number range won't restore trust"
 image = "/postimages/trends/spam-risk-vs-telemarketer.webp"
 comments = true
 +++

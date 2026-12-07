@@ -4,7 +4,7 @@ date = "2026-08-19T10:00:00+02:00"
 draft = false
 tags = ["hospitality","phygital","cx","hoteltech"]
 title = "The Phone We Stopped Using — Except in Every Hotel Room"
-description = "Hospitality Trends"
+description = "Why every hotel room still has a landline no guest uses"
 image = "/postimages/trends/hotel-room-landline-phone.webp"
 comments = true
 +++

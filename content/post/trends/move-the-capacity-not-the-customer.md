@@ -4,7 +4,7 @@ date = "2026-10-12T09:00:00+02:00"
 draft = false
 tags = ["phygital","telepresencia","videortc","banking","cx","ivrpowers"]
 title = "Move the Capacity, Not the Customer"
-description = "CX Trends"
+description = "Bring the right expert to the customer, not the customer to the expert"
 image = "/postimages/trends/move-the-capacity-not-the-customer.webp"
 comments = true
 +++

@@ -4,7 +4,7 @@ date = "2026-05-27T09:00:00+02:00"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.25.0"
-description = "Product Update"
+description = "Adds PWA support to install Web ACD on desktop or mobile"
 image = "/postimages/updates/ivrpowers-posts-01.103.jpeg"
 comments = true
 +++

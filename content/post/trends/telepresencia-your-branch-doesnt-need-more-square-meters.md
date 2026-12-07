@@ -4,7 +4,7 @@ date = "2026-08-14T15:00:00+02:00"
 draft = false
 tags = ["telepresence","cx","phygital","videortc"]
 title = "Telepresence: Your Branch Doesn't Need More Square Meters"
-description = "CX Trends"
+description = "Service no longer tied to square meters, local staff or opening hours"
 image = "/postimages/trends/telepresencia-video-kiosk-lobby.webp"
 comments = true
 +++

@@ -4,7 +4,7 @@ date = "2026-11-22T16:30:00+02:00"
 draft = false
 tags = ["telecom","ott","satellite","telepresencia","phygital","ivrpowers"]
 title = "When the Internet Runs Through Space, Operators Are Left with Local Services"
-description = "Telecom Trends"
+description = "If access runs through space, operators are left with local services"
 image = "/postimages/trends/when-the-internet-runs-through-space.webp"
 comments = true
 +++

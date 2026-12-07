@@ -4,7 +4,7 @@ date = "2026-07-10T09:00:00+02:00"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.26.0"
-description = "Product Update"
+description = "Adds two-factor authentication by email OTP"
 image = "/postimages/updates/ivrpowers-posts-01.103.jpeg"
 comments = true
 +++

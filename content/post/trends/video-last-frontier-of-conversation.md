@@ -4,7 +4,7 @@ date = "2026-11-06T09:00:00+02:00"
 draft = false
 tags = ["ai","videocall","webrtc","multimodal","cx","ivrpowers"]
 title = "Video, the Last Frontier of Conversation"
-description = "CX Trends"
+description = "Why AI can't yet hold a video conversation, and how AI + humans can today"
 image = "/postimages/trends/video-last-frontier-of-conversation.webp"
 comments = true
 +++

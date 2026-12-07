@@ -4,7 +4,7 @@ date = "2026-08-23T10:00:00+02:00"
 draft = false
 tags = ["telepresencia","phygital","videortc","webacd","healthcare","cx","ivrpowers"]
 title = "Better Coordinated in the Consultation, Not After It"
-description = "Healthcare Use Case"
+description = "Settle tests and admin steps during the consultation, not after it"
 image = "/postimages/industries/second-opinion-live-tablet-consult.webp"
 comments = true
 +++

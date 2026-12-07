@@ -4,7 +4,7 @@ date = "2026-11-17T16:30:00+02:00"
 draft = false
 tags = ["fraud","banking","security","smartivr","cx","ivrpowers"]
 title = "When the Bank Asks for What It Says It Never Asks For"
-description = "CX Trends"
+description = "When a bank asks by phone for the data it says it never asks for"
 image = "/postimages/trends/bank-asks-what-it-never-asks.webp"
 comments = true
 +++

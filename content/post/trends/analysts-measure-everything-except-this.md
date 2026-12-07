@@ -4,7 +4,7 @@ date = "2026-11-05T09:00:00+02:00"
 draft = false
 tags = ["vccaas","videocall","contactcenter","ai","cx","ivrpowers"]
 title = "Analysts Measure Everything in the Contact Center. Except This"
-description = "CX Trends"
+description = "Video has no analyst category. VCCaaS makes it a contact center layer"
 image = "/postimages/trends/vccaas-video-layer-contact-center.webp"
 comments = true
 +++

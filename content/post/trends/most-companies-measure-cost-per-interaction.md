@@ -4,7 +4,7 @@ date = "2026-03-19T12:00:00+02:00"
 draft = false
 tags = ["videocall","rtc", "cx"]
 title = "Most companies measure cost per interaction. Your customer measures the value of the experience."
-description = "CX Trends"
+description = "AI agents vs. humans on video, compared on the same CX indicators"
 image = "/postimages/trends/ivrpowers-slides-01-2026.003.jpeg"
 comments = true
 +++

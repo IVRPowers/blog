@@ -4,7 +4,7 @@ date = "2026-12-01T16:30:00+02:00"
 draft = false
 tags = ["phygital","telepresencia","kiosk","webacd","cx","ivrpowers"]
 title = "The Last Piece of Paper in a Digital Experience"
-description = "CX Trends"
+description = "Moving the branch wait from a paper ticket to the customer's phone"
 image = "/postimages/trends/the-last-paper-ticket.webp"
 comments = true
 +++

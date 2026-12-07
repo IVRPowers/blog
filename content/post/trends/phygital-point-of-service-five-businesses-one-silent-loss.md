@@ -4,7 +4,7 @@ date = "2026-09-26T09:00:00+02:00"
 draft = false
 tags = ["phygital","telepresencia","videortc","webacd","banking","hospitality","healthcare","retail","automotive","cx","ivrpowers"]
 title = "The Phygital Point of Service: Five Businesses, One Silent Loss"
-description = "CX Trends"
+description = "One day in five businesses: the customers lost to queues, and how to win them back"
 image = "/postimages/trends/phygital-point-of-service-five-businesses.webp"
 comments = true
 +++

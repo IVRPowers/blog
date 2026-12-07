@@ -4,7 +4,7 @@ date = "2026-11-18T16:30:00+02:00"
 draft = false
 tags = ["fraud","banking","security","webrtc","rtc","cx","ivrpowers"]
 title = "Verifying the Phone Call Isn't Enough. Remove It."
-description = "CX Trends"
+description = "Call-status banners don't fix phone fraud. Removing the call does"
 image = "/postimages/trends/verifying-the-call-isnt-enough.webp"
 comments = true
 +++

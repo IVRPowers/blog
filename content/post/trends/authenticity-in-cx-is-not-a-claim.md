@@ -4,7 +4,7 @@ date = "2026-08-07T11:00:00+02:00"
 draft = false
 tags = ["cx","customerexperience","authenticity"]
 title = "Authenticity Isn't a Claim. It's What Survives the Moment No One's Watching"
-description = "CX Trends"
+description = "Authenticity in CX shows in what a company does right after a mistake"
 image = "/postimages/trends/authenticity-cx-handoff.webp"
 comments = true
 +++

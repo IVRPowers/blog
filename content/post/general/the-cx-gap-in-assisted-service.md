@@ -4,7 +4,7 @@ date = "2026-08-15T00:00:00+02:00"
 draft = false
 tags = ["cx","customerexperience","assistedservice","video"]
 title = "The CX Gap in Assisted Service"
-description = "CX Research"
+description = "Our CX Gap 2026 report: where assisted service breaks down, by sector"
 image = "/postimages/general/ivrpowers-slides-09-2026.003.webp"
 comments = true
 +++

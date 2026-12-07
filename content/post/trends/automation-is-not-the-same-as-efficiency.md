@@ -4,7 +4,7 @@ date = "2026-08-28T09:00:00+02:00"
 draft = false
 tags = ["ai","automation","selfservice","cx"]
 title = "Automation Is Not the Same as Efficiency"
-description = "CX Trends"
+description = "Removing people from a process isn't efficiency. Here's the difference"
 image = "/postimages/trends/automation-is-not-efficiency.webp"
 comments = true
 +++

@@ -4,7 +4,7 @@ date = "2026-11-03T09:00:00+02:00"
 draft = false
 tags = ["telepresencia","phygital","videortc","webacd","banking","cx","ivrpowers"]
 title = "The Phygital Branch: Your Best Specialist, in Every Branch, Instantly"
-description = "Banking Use Case"
+description = "Connect each branch customer with the best available specialist, face to face"
 image = "/postimages/industries/phygital-branch-best-specialist.webp"
 comments = true
 +++

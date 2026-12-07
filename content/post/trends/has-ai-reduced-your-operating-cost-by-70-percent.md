@@ -4,7 +4,7 @@ date = "2026-03-19T09:00:00+02:00"
 draft = false
 tags = ["videocall","rtc", "cx"]
 title = "Has AI reduced your operating cost by 70%? Or perhaps you've lost customers without seeing it or knowing it."
-description = "CX Trends"
+description = "Lower cost per interaction can hide customers you're silently losing"
 image = "/postimages/trends/ivrpowers-slides-01-2026.002.jpeg"
 comments = true
 +++
