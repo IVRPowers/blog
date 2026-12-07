@@ -1,20 +1,20 @@
 +++
 categories = ["general"]
 date = "2026-12-07T09:00:00-06:00"
-description = "What this blog covers: Phygital service, VCCaaS and assisted CX"
+description = "What this blog covers: Phygital, VCCaaS and assisted CX"
 draft = false
 tags = ["phygital","vccaas","cx","telepresencia","ivrpowers"]
-title = "Start Here: Phygital Service, VCCaaS and Assisted CX"
+title = "Start Here: Phygital, VCCaaS and Assisted CX"
 image = "/postimages/general/start-here-phygital.webp"
 weight = 1
 featured = true
 +++
 
-![Start Here: Phygital Service, VCCaaS and Assisted CX](/postimages/general/start-here-phygital.webp)
+![Start Here: Phygital, VCCaaS and Assisted CX](/postimages/general/start-here-phygital.webp)
 ------------
 ###### Photo source: Interactive Powers
 
-# Start Here: Phygital Service, VCCaaS and Assisted CX
+# Start Here: Phygital, VCCaaS and Assisted CX
 ---
 
 This is the Interactive Powers blog. Almost everything we publish comes back to one question: **how do you put the right person in front of the customer at the moment it matters**, whether the customer is in a branch, on a website or in an app?
@@ -23,7 +23,7 @@ Automation already handles simple requests well. The gap is in complex ones (adv
 
 ## Three ideas we keep coming back to
 
-**Phygital service.** A physical point of service (a branch, a hotel lobby, a clinic, a store) connected to remote experts by video. The customer is served face to face through a Video Kiosk, a tablet or their own phone, by the best person available, wherever that person is.
+**Phygital.** A physical point of service (a branch, a hotel lobby, a clinic, a store) connected to remote experts by video. The customer is served face to face through a Video Kiosk, a tablet or their own phone, by the best person available, wherever that person is.
 
 **VCCaaS (Video Contact Center as a Service).** Video added as a layer of the contact center you already run: same queues, same agents, same routing, reachable from any channel. When the agent can see, more cases are resolved the first time.
 

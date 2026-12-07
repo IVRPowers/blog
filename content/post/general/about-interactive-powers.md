@@ -22,20 +22,20 @@ weight = 5
 
 Our platforms bring real-time voice and video into contact centers and points of service:
 
-* ✅ **Video RTC**: video calling for customer service, integrated with the contact center, including Genesys Cloud as a Genesys AppFoundry partner.
+* ✅ **Video RTC**: video calling built into the contact center.
 * ✅ **Web ACD**: queues and routing for voice and video agents.
-* ✅ **Video REC**: recording and secure custody of video interactions, ready for audits and claims.
-* ✅ **Smart IVR**: carrier-grade voice applications, and a gateway that connects AI Agents to real telephony.
+* ✅ **Video REC**: secure recording and custody of video calls.
+* ✅ **Smart IVR**: voice applications and a gateway for AI Agents.
 
 ## Two ways of serving customers
 
-**Phygital service.** Branches, hotels, clinics and stores connected to remote experts through Video Kiosks, tablets and QR codes. The customer is served face to face, without the expert having to be on site.
+**Phygital.** Branches, hotels, clinics and stores connected to remote experts through Video Kiosks, tablets and QR codes. The customer is served face to face, without the expert having to be on site.
 
 **VCCaaS.** Video as a layer of the contact center a company already runs: the same queues and agents, reachable from any channel.
 
 ## Where we work
 
-Banking, insurance, healthcare, the public sector, telecom and BPO, across Latin America, Europe and the United States, directly and through partners.
+Banking, insurance, healthcare, the public sector, telecom and BPO, across Latin America, Europe and the United States, directly and through partners. Video RTC also integrates with Genesys Cloud, as a Genesys AppFoundry partner.
 
 ## How we see customer service
 
