@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-11-12T20:00:00+02:00"
-description = "Make video calls from WhatsApp conversations"
+description = "Add click-to-call to WhatsApp chats so customers can talk to an agent"
 draft = false
 tags = ["whatsapp","videortc","videocall"]
 title = "Click-to-Call into WhatsApp conversations"

@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2025-03-20T20:00:00+02:00"
-description = "Key Performance Indicator"
+description = "Why first-contact resolution is the KPI customers care about most"
 draft = false
 tags = ["rtc","kpi","videocall"]
 title = "Maximizing First Call Resolution (FCR): The Number One Priority for Customers"

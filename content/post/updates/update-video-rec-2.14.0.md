@@ -4,7 +4,7 @@ date = "2025-05-23T09:00:00+02:00"
 draft = false
 tags = ["videorec","rec","ivrpowers","changelog"]
 title = "Video REC v2.14.0"
-description = "Product Update"
+description = "Adds Single Sign-On (SSO) via SAML"
 image = "/postimages/updates/ivrpowers-posts-01.104.jpeg"
 comments = true
 +++

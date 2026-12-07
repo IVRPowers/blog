@@ -4,7 +4,7 @@ date = "2024-11-27T21:00:00+02:00"
 draft = false
 tags = ["custexp","cx","videocall","marketing", "businessstrategy","contactcenter"]
 title = "Why do many companies not implement video calling services?"
-description = "Business Trends"
+description = "Why many companies haven't adopted video calls in service, and how to start"
 image = "/postimages/trends/ivrpowers-slides-11-2024.025.jpeg"
 comments = true
 +++

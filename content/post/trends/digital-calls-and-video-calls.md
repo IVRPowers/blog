@@ -4,7 +4,7 @@ date = "2025-06-30T12:00:00+02:00"
 draft = false
 tags = ["rtc","videocall","marketing", "businessstrategy"]
 title = "Digital Calls and Video Calls: A Strategic Decision"
-description = "Contact Center Trends"
+description = "Six strategic reasons to move from phone calls to digital and video calls"
 image = "/postimages/trends/ivrpowers-slides-09-2025.005.jpeg"
 comments = true
 +++

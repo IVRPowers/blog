@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-11-19T12:00:00+02:00"
-description = "Productivity & Performance"
+description = "Transactional video calls: contact center video powered by SPLIT and Web ACD"
 draft = false
 tags = ["contactcenter","videortc","videocall"]
 title = "Transactional Video Calls"

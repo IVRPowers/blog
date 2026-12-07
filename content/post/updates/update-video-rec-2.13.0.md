@@ -4,7 +4,7 @@ date = "2025-01-21T09:00:00+02:00"
 draft = false
 tags = ["videorec","rec","ivrpowers","changelog"]
 title = "Video REC v2.13.0"
-description = "Product Update"
+description = "Slack Web API notifications and an improved recordings interface"
 image = "/postimages/updates/ivrpowers-posts-01.104.jpeg"
 comments = true
 +++

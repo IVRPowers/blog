@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2025-02-08T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "Omnichannel fails not for lack of technology, but of integration"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "The Omnichannel Paradox"

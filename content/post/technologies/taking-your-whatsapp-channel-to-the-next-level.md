@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2025-01-30T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "How contact centers can take WhatsApp beyond text and automation"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "Taking Your WhatsApp Channel to the Next Level"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2024-11-19T10:00:00+02:00"
-description = "Announcement"
+description = "Web ACD 1.21 adds a KPI dashboard for video calling operations"
 draft = false
 tags = ["acd","webacd","kpi"]
 title = "Video Calling KPI Dashboard"

@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2025-04-22T18:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "Why video in the contact center needs ACD routing, not just a video tool"
 draft = false
 tags = ["videocall","telephony","contactcenter","cx"]
 title = "Why is Video RTC integration so different for Contact Centers?"

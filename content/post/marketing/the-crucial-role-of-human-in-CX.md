@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-03-12T20:00:00+02:00"
-description = "Customer Engagement"
+description = "AI brings speed; humans bring the empathy that CX still needs"
 draft = false
 tags = ["CX","videochat","businessstrategy", "videocalls"]
 title = "Human: The Crucial Factor of CX"

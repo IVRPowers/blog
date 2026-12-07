@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-11-13T20:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "What SPLIT WhatsApp is: escalate a WhatsApp chat to a video call"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split","whatsapp"]
 title = "What is SPLIT WhatsApp?"

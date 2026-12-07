@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2024-04-26T12:00:00+02:00"
-description = "Release Note"
+description = "Adds new Spanish locales and text-mode editing of queue apps"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.18.0"

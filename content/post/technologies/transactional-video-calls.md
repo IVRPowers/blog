@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-02-25T21:00:00+02:00"
-description = "Live Communications"
+description = "Transactional video calls: chat, sharing and tools inside one video call"
 draft = false
 tags = ["video", "videocall", "videortc", "vcc","videorec"]
 title = "Transactional Video Calls: Revolutionizing Virtual Interactions"

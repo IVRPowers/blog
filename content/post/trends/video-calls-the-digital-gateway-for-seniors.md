@@ -4,7 +4,7 @@ date = "2025-02-13T12:00:00+02:00"
 draft = false
 tags = ["custexp","cx","videocall","marketing", "businessstrategy","contactcenter"]
 title = "Video Calls: The Digital Gateway for Seniors"
-description = "Social Trends"
+description = "Seniors are ready for video calls: an overlooked customer segment"
 image = "/postimages/trends/ivrpowers-slides-02-2025.002.jpeg"
 comments = true
 +++

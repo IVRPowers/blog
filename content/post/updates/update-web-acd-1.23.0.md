@@ -4,7 +4,7 @@ date = "2025-11-10T09:00:00+02:00"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.23.0"
-description = "Product Update"
+description = "Adds Hungarian language support and improves first-call audio reliability"
 image = "/postimages/updates/ivrpowers-posts-01.103.jpeg"
 comments = true
 +++

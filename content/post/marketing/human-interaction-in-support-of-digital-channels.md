@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-03-17T20:00:00+02:00"
-description = "Customer Engagement"
+description = "Online transactions fail for lack of trust. Human help closes the gap"
 draft = false
 tags = ["CX","rtc","videortc", "videocalls"]
 title = "Human interaction in support of digital channels"

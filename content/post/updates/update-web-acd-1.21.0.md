@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2024-10-09T12:00:00+02:00"
-description = "Release Note"
+description = "New supervisor permissions, call event triggers and a transfer user selector"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.21.0"

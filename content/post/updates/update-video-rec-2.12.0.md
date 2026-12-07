@@ -4,7 +4,7 @@ date = "2024-12-20T09:00:00+02:00"
 draft = false
 tags = ["videorec","rec","ivrpowers","changelog"]
 title = "Video REC v2.12.0"
-description = "Product Update"
+description = "Recordings list ordered by sequence number, with clearer grouping"
 image = "/postimages/updates/ivrpowers-posts-01.104.jpeg"
 comments = true
 +++

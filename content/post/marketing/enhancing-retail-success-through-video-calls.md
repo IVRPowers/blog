@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-02-13T10:51:29+02:00"
-description = "Customer Engagement"
+description = "How video calls turn retail service into personal advice"
 draft = false
 tags = ["retail","videochat","businessstrategy", "videocalls"]
 title = "Enhancing Retail Success through Video Calls"

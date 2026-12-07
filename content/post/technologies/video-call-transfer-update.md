@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2025-02-25T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "Web ACD video call transfers now show every agent's status in real time"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "Video Call Transfer Update"

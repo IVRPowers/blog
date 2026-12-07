@@ -4,7 +4,7 @@ date = "2025-01-22T12:00:00+02:00"
 draft = false
 tags = ["custexp","cx","videocall","marketing", "businessstrategy","contactcenter"]
 title = "Why you should implement video calling services?"
-description = "Business Trends"
+description = "The business challenges that video calling services solve"
 image = "/postimages/trends/ivrpowers-slides-12-2024.005.jpeg"
 comments = true
 +++

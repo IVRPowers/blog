@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2024-12-24T12:00:00+02:00"
-description = "Season Greetings"
+description = "Season's greetings from the Interactive Powers team"
 draft = false
 tags = ["marketing","ivrpowers"]
 title = "Merry Christmas!"

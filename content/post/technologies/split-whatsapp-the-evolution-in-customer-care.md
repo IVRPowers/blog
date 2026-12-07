@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2025-03-12T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "SPLIT WhatsApp: escalate a WhatsApp chat to voice or video with an agent"
 draft = false
 tags = ["whatsapp", "rtc", "cctr", "split"]
 title = "SPLIT WhatsApp: The Evolution in Advanced Customer Service through Messaging"

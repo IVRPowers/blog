@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2025-12-31T12:00:00+02:00"
-description = "Season Greetings"
+description = "Our best wishes for 2026 from the Interactive Powers team"
 draft = false
 tags = ["marketing","ivrpowers"]
 title = "Happy New Year 2026!"

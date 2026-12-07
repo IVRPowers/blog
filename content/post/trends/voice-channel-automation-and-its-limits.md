@@ -4,7 +4,7 @@ date = "2025-12-30T12:00:00+02:00"
 draft = false
 tags = ["videocall","Phone", "businessstrategy"]
 title = "Voice Channel Automation and Its Limits"
-description = "Contact Center Trends"
+description = "Voicebots handle guided dialogues; complex cases need a human on video"
 image = "/postimages/trends/ivrpowers-slides-13-2025.004.jpeg"
 comments = true
 +++

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2025-02-05T15:00:00+02:00"
-description = "Announcement"
+description = "New Web ACD skin with shortcut buttons for chat and messaging channels"
 draft = false
 tags = ["acd","webacd"]
 title = "Shortcut Buttons for Web ACD"

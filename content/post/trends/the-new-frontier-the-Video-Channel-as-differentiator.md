@@ -4,7 +4,7 @@ date = "2025-12-30T15:00:00+02:00"
 draft = false
 tags = ["videocall","rtc", "businessstrategy"]
 title = "The New Frontier: The Video Channel as Differentiator"
-description = "Contact Center Trends"
+description = "Humans can't beat AI on speed, but win on video: the channel of trust"
 image = "/postimages/trends/ivrpowers-slides-13-2025.007.jpeg"
 comments = true
 +++

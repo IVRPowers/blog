@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2024-11-11T21:30:00+02:00"
-description = "All-in-One Starter Bundle"
+description = "Video CC Lite: all-in-one video contact center starter bundle for SMBs"
 draft = false
 tags = ["videortc","rtc","videocc"]
 title = "Video CC Lite"

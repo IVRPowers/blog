@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-03-03T20:00:00+02:00"
-description = "Customer Engagement"
+description = "How transactional video calls improve service in tourism and hotels"
 draft = false
 tags = ["tourism","videochat","businessstrategy", "videocalls","hotels"]
 title = "Video Communications for Tourism & Hostelry"

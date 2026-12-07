@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2024-11-19T11:00:00+02:00"
-description = "Video Recording Update"
+description = "Video REC post-processing: tools to manage and process video recordings"
 draft = false
 tags = ["acd","webacd","kpi"]
 title = "Video REC: Post-Processing"

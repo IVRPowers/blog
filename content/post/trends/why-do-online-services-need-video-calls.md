@@ -4,7 +4,7 @@ date = "2025-02-23T12:00:00+02:00"
 draft = false
 tags = ["custexp","cx","videocall","marketing", "businessstrategy","contactcenter"]
 title = "Why do online services require video calls?"
-description = "Business Trends"
+description = "Why online services lose customers without video calls"
 image = "/postimages/trends/ivrpowers-slides-01-2025.024.jpeg"
 comments = true
 +++

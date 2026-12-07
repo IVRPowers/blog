@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-04-06T10:00:00+02:00"
-description = "Digital Transformation"
+description = "How video calls help scale and optimize remote sales teams"
 draft = false
 tags = ["retail","videochat","businessstrategy", "videocalls"]
 title = "Scaling & Empowering Sales Teams"

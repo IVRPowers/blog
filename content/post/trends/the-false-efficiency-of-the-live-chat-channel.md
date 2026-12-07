@@ -4,7 +4,7 @@ date = "2025-12-29T12:00:00+02:00"
 draft = false
 tags = ["videocall","livechat", "businessstrategy"]
 title = "The False Efficiency of the Live Chat Channel"
-description = "Contact Center Trends"
+description = "Agents juggling several chats isn't efficient. Leave text to AI"
 image = "/postimages/trends/ivrpowers-slides-13-2025.002.jpeg"
 comments = true
 +++

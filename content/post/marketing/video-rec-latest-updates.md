@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-11-20T18:00:00+02:00"
-description = "Security & Performance"
+description = "Video REC updates: user logs export, security and usability improvements"
 draft = false
 tags = ["security","videorec","recording"]
 title = "Video REC: Latest Updates"

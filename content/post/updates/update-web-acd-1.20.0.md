@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2024-08-27T12:00:00+02:00"
-description = "Release Note"
+description = "Revamped queues dashboard and improved incoming call window"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.20.0"

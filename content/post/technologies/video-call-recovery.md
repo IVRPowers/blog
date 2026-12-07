@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-11-20T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "Video Call Recovery: reconnect to the same agent in one click after a drop"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "Video Call Recovery"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2025-02-14T12:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "Verifying customer identity by video call against fraud and identity theft"
 draft = false
 tags = ["rtc", "cctr", "security","videocall"]
 title = "Identity Verification by Video Calling"

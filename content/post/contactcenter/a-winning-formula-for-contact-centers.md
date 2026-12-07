@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2025-07-24T12:00:00+02:00"
-description = "The Future of CX"
+description = "Automation handles the routine; human agents win where it matters"
 draft = false
 tags = ["split","contactcenter","cx"]
 title = "A Winning Formula for Contact Centers: Intelligent Automation Powered by Human Agents"

@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-02-18T10:30:30+02:00"
-description = "Customer Engagement"
+description = "Video calls keep your business connected with customers anywhere"
 draft = false
 tags = ["videochat","businessstrategy", "videocalls"]
 title = "Keep your Business connected Everywhere"

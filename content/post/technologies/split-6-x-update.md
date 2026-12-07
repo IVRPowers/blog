@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-11-11T20:00:05+02:00"
-description = "New Release & Protocols Improvement"
+description = "SPLIT 6.x separates video, audio and data streams over SIP and WebRTC"
 draft = false
 tags = ["webrtc","videortc", "rtc", "cctr", "split"]
 title = "SPLIT 6.x Update"

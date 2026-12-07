@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-03-16T10:00:00+02:00"
-description = "Customer Engagement"
+description = "Video assistance for online stores: product demos and live advice"
 draft = false
 tags = ["ecommerce","videochat","businessstrategy", "videocalls","store"]
 title = "Empowering Online Stores with Video Assistance"

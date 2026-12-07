@@ -4,7 +4,7 @@ date = "2024-12-03T09:00:00+02:00"
 draft = false
 tags = ["videorec","rec","ivrpowers","changelog"]
 title = "Video REC v2.11.0"
-description = "Product Update"
+description = "Adds an IP allow-list for login and password reset, with activity logging"
 image = "/postimages/updates/ivrpowers-posts-01.104.jpeg"
 comments = true
 +++

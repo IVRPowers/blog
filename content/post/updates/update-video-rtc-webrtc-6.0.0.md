@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2024-07-04T12:00:00+02:00"
-description = "Release Note"
+description = "Webclient events, remote video sizing, fullscreen sharing and quality options"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v6.0.0"

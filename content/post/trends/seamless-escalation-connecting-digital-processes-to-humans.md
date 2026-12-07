@@ -4,7 +4,7 @@ date = "2025-04-29T12:00:00+02:00"
 draft = false
 tags = ["rtc","videocall","marketing", "businessstrategy"]
 title = "Seamless Escalation: Connecting Digital Processes to Humans"
-description = "Contact Center Trends"
+description = "Why the phone is a poor way to escalate from AI to a human agent"
 image = "/postimages/trends/ivrpowers-slides-05-2025.022.webp"
 comments = true
 +++

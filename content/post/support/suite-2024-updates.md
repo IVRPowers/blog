@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2024-02-15T20:00:26+02:00"
-description = "Roadmap & Documentation"
+description = "Summary of the 2024 roadmap updates across our platforms"
 draft = false
 tags = ["support","videortc","smartivr","webacd", "videorec"]
 title = "Suite 2024 Updates"

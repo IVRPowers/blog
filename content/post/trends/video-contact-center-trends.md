@@ -4,7 +4,7 @@ date = "2024-11-12T21:00:00+02:00"
 draft = false
 tags = ["custexp","cx","videochat","marketing", "businessstrategy","contactcenter"]
 title = "Video Contact Center Trends"
-description = "How Can We Help Your Business with Video Calls?"
+description = "Video is the underused contact center channel customers already want"
 image = "/postimages/trends/ivrpowers-slides-11-2024.002.jpeg"
 comments = true
 +++

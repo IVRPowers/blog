@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-04-16T10:00:00+02:00"
-description = "Digital Transformation"
+description = "What video kiosks are and how they connect physical and digital service"
 draft = false
 tags = ["retail","videochat","businessstrategy", "videocalls"]
 title = "Video Kiosks: Integrating the Phygital Experience"

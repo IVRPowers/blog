@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2024-11-21T18:00:00+02:00"
-description = "Customer Engagement"
+description = "PCI-DSS payment IVR: take card payments by phone without agents seeing data"
 draft = false
 tags = ["ivr","telephony","contactcenter","creditcard","payments"]
 title = "IVR PCI-DSS for Credit Card Payments"

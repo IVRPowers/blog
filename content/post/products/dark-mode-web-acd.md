@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2024-05-27T10:00:00+02:00"
-description = "Announcement"
+description = "Dark mode for Web ACD, for agent comfort during long shifts"
 draft = false
 tags = ["acd","webacd"]
 title = "Coming Soon: Dark Mode for Web ACD"

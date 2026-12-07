@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2024-05-28T12:00:00+02:00"
-description = "Release Note"
+description = "Adds dark mode to the web interface"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.19.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-11-13T20:00:00+02:00"
-description = "Video Real-Time Communications"
+description = "SPLIT Deaf Interpreter: sign language interpreters joined to phone calls"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "What is SPLIT Deaf Interpreter?"

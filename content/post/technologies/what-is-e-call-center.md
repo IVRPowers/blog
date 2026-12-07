@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2024-11-12T21:30:00+02:00"
-description = "Technology / Solution Definition"
+description = "What an e-Call Center is: real-time service beyond the phone"
 draft = false
 tags = ["webrtc","rtc"]
 title = "What is e-Call Center?"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2024-02-24T20:00:00+02:00"
-description = "Video-centric Web Phone"
+description = "Web ACD adds languages and locations for countries across the Americas"
 draft = false
 tags = ["acd","webacd"]
 title = "Language & Location for Web ACD 1.x"

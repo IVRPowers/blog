@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2024-02-21T21:00:00+02:00"
-description = "Customer Engagement"
+description = "Video calls for car dealerships: remote vehicle consultations and sales"
 draft = false
 tags = ["automobile","videochat","businessstrategy", "videocalls","cardealer"]
 title = "Transforming Car Dealerships with Video Calls"
