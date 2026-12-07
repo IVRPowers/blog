@@ -1,26 +1,49 @@
 +++
 categories = ["general"]
-date = "2017-06-12T20:40:07+02:00"
-description = "High Tech Startup"
+date = "2026-12-07T09:00:00-06:00"
+description = "WebRTC and SIP voice and video platforms for customer service, since 2015"
 draft = false
-tags = ["marketing","ivrpowers", "startup"]
+tags = ["ivrpowers","company","phygital","vccaas","telepresencia"]
 title = "About Interactive Powers"
-image = "/postimages/general/ivrpowers-posts-01.003.jpeg"
+image = "/postimages/general/about-interactive-powers.webp"
 weight = 5
-
 +++
 
-![Interactive Powers](/postimages/general/ivrpowers-posts-01.003.jpeg)
----------
+![About Interactive Powers](/postimages/general/about-interactive-powers.webp)
+------------
 ###### Photo source: Interactive Powers
 
-**Interactive Powers** develops technology that helps your organization connect, communicate and engage with your customers, employees and stakeholders. Contact with us to find out more about how we can help you achieve your business communication goals. 
+# About Interactive Powers
+---
 
-**Interactive Powers** delivers communication platforms that enables advanced real-time interactions over public or private networks. We allow to deploy secure channels with unified voice, video, live chat and screen sharing capabilities for web, apps, and kiosk-based customer engagement to sale or support faster than ever.
+**We help organizations put the right expert in front of the customer, wherever each of them is.**
 
-**Interactive Powers** transforms the way you interact with your users. We can change the way people communicate with your brand providing a greater customer experience. With our remote face-to-face communications, you will improve your client relationship and get more successful sales or loyalty programs.
+## What we build
 
-**Interactive Powers** solutions are designed to be easily integrated into your existing processes. You do not need to remove your current phone lines or equipments. We make all integration as simple as tapping a button in your web browser, tablet or mobile phone.
+Our platforms bring real-time voice and video into contact centers and points of service:
+
+* ✅ **Video RTC**: video calling for customer service, integrated with the contact center, including Genesys Cloud as a Genesys AppFoundry partner.
+* ✅ **Web ACD**: queues and routing for voice and video agents.
+* ✅ **Video REC**: recording and secure custody of video interactions, ready for audits and claims.
+* ✅ **Smart IVR**: carrier-grade voice applications, and a gateway that connects AI Agents to real telephony.
+
+## Two ways of serving customers
+
+**Phygital service.** Branches, hotels, clinics and stores connected to remote experts through Video Kiosks, tablets and QR codes. The customer is served face to face, without the expert having to be on site.
+
+**VCCaaS.** Video as a layer of the contact center a company already runs: the same queues and agents, reachable from any channel.
+
+## Where we work
+
+Banking, insurance, healthcare, the public sector, telecom and BPO, across Latin America, Europe and the United States, directly and through partners.
+
+## How we see customer service
+
+Automation should handle what is simple. Complex, sensitive and high-value conversations deserve a person, and that person no longer needs to be in the same room as the customer.
+
+> Interactive Powers is a software and communications platform company founded in 2015, with offices in Madrid and Miami. It builds WebRTC and SIP-based real-time voice and video technology for contact centers and customer-facing channels: Smart IVR, Video RTC, Web ACD and Video REC. Its platforms run in banking, insurance, healthcare, public sector, telecom and BPO.
+
+👉🏻 Want to see it working? Visit [interactivepowers.com](https://interactivepowers.com/) or read [where to start on this blog](/post/general/welcome-blog/).
 
 ---
 [Interactive Powers](http://www.ivrpowers.com/) - Streamline your business communications

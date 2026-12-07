@@ -1,40 +1,45 @@
 +++
 categories = ["general"]
-date = "2020-01-30T20:40:07+02:00"
-description = "Press Media"
+date = "2026-12-07T09:00:00-06:00"
+description = "Logo, colors, typography and icons of the IntPowers Brand Kit 2026"
 draft = false
-tags = ["marketing","ivrpowers", "brand"]
+tags = ["marketing","ivrpowers","brand"]
 title = "Our Brand & Media Kit"
-image = "/postimages/general/brand-kit.006.png"
+image = "/postimages/general/brand-media-kit-2026.webp"
 weight = 5
 +++
 
-![Interactive Powers](/postimages/general/brand-kit.006.png)
+![Our Brand & Media Kit](/postimages/general/brand-media-kit-2026.webp)
 ---------
 ###### Photo source: Interactive Powers
 
-The [Interactive Powers](https://interactivepowers.com) brand is an expression of our team, culture and the solutions we create. To tell our story and represent our brand, here are our brand assets. We’d like to keep our brand consistent. If you have questions about how to use the Interactive Powers brand correctly, reach out to us.
+The [Interactive Powers](https://interactivepowers.com) brand is an expression of our team, our culture and the solutions we build. These are the assets to represent it correctly in press, partner and customer materials.
 
-##	Our Story
+## Our Story
 
-[Interactive Powers](https://interactivepowers.com) provides [Smart IVR](https://ivrpowers.com/voicexml) and [Video RTC](https://ivrpowers.com/videortc) platforms to reimagine enterprise customer service to deliver standout experiences. With our customer-centric solutions, Interactive Powers helps brands increase satisfaction and loyalty by empowering agents to engage customers in personalized, efficient, and effortless conversations. Interactive Powers is an **Software Development** company and **Communications Platform as Service (CPaaS)**. Headquartered in Miami since 2020, Interactive Powers was founded in 2015.
+> Interactive Powers is a software and communications platform company founded in 2015, with offices in Madrid and Miami. It builds WebRTC and SIP-based real-time voice and video technology for contact centers and customer-facing channels: Smart IVR, Video RTC, Web ACD and Video REC. Its platforms run in banking, insurance, healthcare, public sector, telecom and BPO.
 
-##	Our Logo
+## What's in the Brand Kit 2026
 
-![Interactive Powers Logo 1](/postimages/general/brand-kit.001.png)
-![Interactive Powers Logo 2](/postimages/general/brand-kit.002.png)
+* ✅ **Logo**: horizontal logo, vertical lockup, square mark and isotype, in SVG, PDF, EPS and PNG.
+* ✅ **Color**: Navy #212F38 and Coral #FF6D5F as brand colors, plus neutral, functional and platform colors, as swatches and design tokens.
+* ✅ **Typography**: Montserrat, under its open font license.
+* ✅ **Icons**: the Video RTC icon set, in two weights.
+* ✅ **Social, favicon and co-branding**: ready-made pieces and partner guidelines.
+* ✅ **Texts**: the company boilerplate in English and Spanish, and how to write each name.
 
-[Download · Brand Media Kit](https://downloads.ivrpowers.com/?dir=brand-kit)
+[Download · Brand & Media Kit](https://downloads.ivrpowers.com/?dir=brand-kit)
 
-Our logo can only be used as permitted by our usage guidelines and with permission from our Marketing team. To make sure you are not misusing our brand, just follow these simple rules:
+## How to use the logo
 
-* Don’t alter the Interactive Powers logo in any way.
-* Never use the white Interactive Powers logo on a black background.
-* Don’t combine the Interactive Powers logo with any other logo or graphics without permission.
-* Follow our placement, size and color guidelines at all times.
+* Use the official files: don't redraw the logo or set it in another typeface.
+* The isotype only appears in Coral, Navy or white.
+* For a single-color version, use the monochrome variant, not a grayscale copy.
+* Don't place the logo inside a box or container that isn't part of the brand.
+* Don't use the legacy "IVRPowers" versions in new communication.
+* First mention in external documents: **Interactive Powers**. After that: **IntPowers**, one word.
 
-For screenshots, headshots or other imagery, contact us at our [Help Center](https://support.ivrpowers.com).
-Deliver effortless, personalized customer service.
+Any use not covered by the Brand Manual needs our approval first: [contact us](https://interactivepowers.com/).
 
 ---
 [Interactive Powers](http://www.ivrpowers.com/) - Streamline your business communications
