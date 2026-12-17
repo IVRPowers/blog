@@ -6,7 +6,43 @@
     <description>Recent content in Tags on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0600</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>code</title>
+      <link>https://blog.ivrpowers.com/tags/code/</link>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/code/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>ivrpowers</title>
+      <link>https://blog.ivrpowers.com/tags/ivrpowers/</link>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/ivrpowers/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>videortc</title>
+      <link>https://blog.ivrpowers.com/tags/videortc/</link>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/videortc/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>webphone</title>
+      <link>https://blog.ivrpowers.com/tags/webphone/</link>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/webphone/</guid>
+      <description></description>
+    </item>
+    
     <item>
       <title>AI</title>
       <link>https://blog.ivrpowers.com/tags/ai/</link>
@@ -44,15 +80,6 @@
     </item>
     
     <item>
-      <title>ivrpowers</title>
-      <link>https://blog.ivrpowers.com/tags/ivrpowers/</link>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/ivrpowers/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>leysac</title>
       <link>https://blog.ivrpowers.com/tags/leysac/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
@@ -71,6 +98,33 @@
     </item>
     
     <item>
+      <title>changelog</title>
+      <link>https://blog.ivrpowers.com/tags/changelog/</link>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/changelog/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>rtc</title>
+      <link>https://blog.ivrpowers.com/tags/rtc/</link>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/rtc/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>webrtc</title>
+      <link>https://blog.ivrpowers.com/tags/webrtc/</link>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/webrtc/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>ih</title>
       <link>https://blog.ivrpowers.com/tags/ih/</link>
       <pubDate>Wed, 09 Dec 2026 09:00:00 -0600</pubDate>
@@ -85,15 +139,6 @@
       <pubDate>Wed, 09 Dec 2026 09:00:00 -0600</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/vccaas/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>videortc</title>
-      <link>https://blog.ivrpowers.com/tags/videortc/</link>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 -0600</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/videortc/</guid>
       <description></description>
     </item>
     
@@ -242,29 +287,11 @@
     </item>
     
     <item>
-      <title>rtc</title>
-      <link>https://blog.ivrpowers.com/tags/rtc/</link>
-      <pubDate>Wed, 18 Nov 2026 16:30:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/rtc/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>security</title>
       <link>https://blog.ivrpowers.com/tags/security/</link>
       <pubDate>Wed, 18 Nov 2026 16:30:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/security/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>webrtc</title>
-      <link>https://blog.ivrpowers.com/tags/webrtc/</link>
-      <pubDate>Wed, 18 Nov 2026 16:30:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/webrtc/</guid>
       <description></description>
     </item>
     
@@ -328,6 +355,15 @@
       <pubDate>Wed, 04 Nov 2026 09:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/voicebot/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>acd</title>
+      <link>https://blog.ivrpowers.com/tags/acd/</link>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/acd/</guid>
       <description></description>
     </item>
     
@@ -494,24 +530,6 @@
     </item>
     
     <item>
-      <title>acd</title>
-      <link>https://blog.ivrpowers.com/tags/acd/</link>
-      <pubDate>Fri, 10 Jul 2026 09:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/acd/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>changelog</title>
-      <link>https://blog.ivrpowers.com/tags/changelog/</link>
-      <pubDate>Fri, 10 Jul 2026 09:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/changelog/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>businessstrategy</title>
       <link>https://blog.ivrpowers.com/tags/businessstrategy/</link>
       <pubDate>Tue, 30 Dec 2025 15:00:00 +0200</pubDate>
@@ -530,6 +548,24 @@
     </item>
     
     <item>
+      <title>rec</title>
+      <link>https://blog.ivrpowers.com/tags/rec/</link>
+      <pubDate>Tue, 30 Dec 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/rec/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>videorec</title>
+      <link>https://blog.ivrpowers.com/tags/videorec/</link>
+      <pubDate>Tue, 30 Dec 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/videorec/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>livechat</title>
       <link>https://blog.ivrpowers.com/tags/livechat/</link>
       <pubDate>Mon, 29 Dec 2025 12:00:00 +0200</pubDate>
@@ -544,24 +580,6 @@
       <pubDate>Thu, 24 Jul 2025 12:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/split/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>rec</title>
-      <link>https://blog.ivrpowers.com/tags/rec/</link>
-      <pubDate>Fri, 23 May 2025 09:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/rec/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>videorec</title>
-      <link>https://blog.ivrpowers.com/tags/videorec/</link>
-      <pubDate>Fri, 23 May 2025 09:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/videorec/</guid>
       <description></description>
     </item>
     
@@ -1304,15 +1322,6 @@
     </item>
     
     <item>
-      <title>code</title>
-      <link>https://blog.ivrpowers.com/tags/code/</link>
-      <pubDate>Thu, 16 Aug 2018 10:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/code/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>debugging</title>
       <link>https://blog.ivrpowers.com/tags/debugging/</link>
       <pubDate>Thu, 16 Aug 2018 10:00:00 +0200</pubDate>
@@ -1354,15 +1363,6 @@
       <pubDate>Thu, 05 Jul 2018 09:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/webclient/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>webphone</title>
-      <link>https://blog.ivrpowers.com/tags/webphone/</link>
-      <pubDate>Mon, 07 May 2018 20:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/webphone/</guid>
       <description></description>
     </item>
     

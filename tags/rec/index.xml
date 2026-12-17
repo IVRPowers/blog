@@ -6,7 +6,35 @@
     <description>Recent content in rec on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 23 May 2025 09:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/rec/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 30 Dec 2025 09:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/rec/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Video REC v2.17.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.17.0/</link>
+      <pubDate>Tue, 30 Dec 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.17.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.17.0 We are pleased to announce that our new Video REC v2.17.0 has been released for suitable production services. This new version adds &amp;ldquo;Remember Me&amp;rdquo; and &amp;ldquo;Continue as last user&amp;rdquo; options to the SSO login, adapts the SSO login flow for Video REC embedded in an iFrame and makes recordings filtering more flexible. All users with previous maintained versions can upgrade today. Please contact our support!</description>
+    </item>
+    
+    <item>
+      <title>Video REC v2.16.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.16.0/</link>
+      <pubDate>Wed, 27 Aug 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.16.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.16.0 We are pleased to announce that our new Video REC v2.16.0 has been released for suitable production services. This new version adds a Single Sign-On (SSO) login flow in a popup window and optimizes the authentication requests when the user is not logged in. All users with previous maintained versions can upgrade today. Please contact our support!
+## [2.16.0] - 2025-08-27 ### Added - Implemented SSO login flow with popup window and parent communication via `postMessage`.</description>
+    </item>
+    
+    <item>
+      <title>Video REC v2.15.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.15.0/</link>
+      <pubDate>Wed, 06 Aug 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.15.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.15.0 We are pleased to announce that our new Video REC v2.15.0 has been released for suitable production services. This new version improves the SAML Single Sign-On with query parameters, automatic user registration and service assignment via custom groups, and a cleanup of inactive users. It also adds new filters in the user management view and a recording download feature controlled per service. All users with previous maintained versions can upgrade today.</description>
+    </item>
+    
     <item>
       <title>Video REC v2.14.0</title>
       <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.14.0/</link>

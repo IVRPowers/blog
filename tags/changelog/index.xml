@@ -6,7 +6,46 @@
     <description>Recent content in changelog on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 10 Jul 2026 09:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/changelog/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/changelog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VideoRTC.js (API) v4.6.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.6.0/</link>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.6.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.6.0 has been released, suitable for Web Development and Mobile SDK. This new version adds fir_freq to the splitClient rooms to ensure periodic keyframes from publishers and comes with a rebranded library documentation, available at videortcjs.doc.ivrpowers.com/4.6.0. All users with previous maintained versions can upgrade today. Please contact our support!
+ChangeLog Version 4.6.0:
+## [4.6.0] - 2026-12-11 ### Added - Added fir_freq to the splitClient rooms to ensure periodic keyframes from publishers ### Changed - Rebranded the library documentation Browse the new documentation portal for all versions: https://videortcjs.</description>
+    </item>
+    
+    <item>
+      <title>Video RTC (WebRTC) v6.1.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-webrtc-6.1.0/</link>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-webrtc-6.1.0/</guid>
+      <description>Release Note We are pleased to announce that our new Video RTC (Gateway WebRTC) v6.1.0 has been released for suitable production services. This new version brings many improvements to the Webclient (reDial, pre-call checks via a validation endpoint, dynamic waiting messages, customizable SIP error responses and new camera/microphone settings), a restyled Remote Viewer with dark/light themes and virtual background support, wake lock on all the use cases, ultra quality for the videoRoom and videoCall modules, and the upgrade to VideoRTC.</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v4.5.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.5.0/</link>
+      <pubDate>Mon, 16 Nov 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.5.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.5.0 has been released, suitable for Web Development and Mobile SDK. This new version adds the facingMode option to the splitClient module and lets the videoCall module choose the call type (audio and video, or audio-only) through the new media parameter. The documentation is available at videortcjs.doc.ivrpowers.com/4.5.0. All users with previous maintained versions can upgrade today. Please contact our support!</description>
+    </item>
+    
+    <item>
+      <title>Web ACD v1.27.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-web-acd-1.27.0/</link>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-web-acd-1.27.0/</guid>
+      <description>Photo source: Interactive Powers Web ACD v1.27.0 We are pleased to announce that our new Web ACD v1.27.0 has been released for suitable production services. This new version propagates the selected theme to triggers and apps, uses the session creation time in the call history and fixes the connected, pause and call timers. All users with previous maintained versions can upgrade today. Please contact our support!
+## [1.27.0] - 2026-10-22 ### Added - Added theme propagation to triggers and apps ### Updated - Changed call history timestamp to use the session creation time instead of the ended time ### Fixed - Fixed timer issues on connected, pause and call counters caused by setInterval throttling - Fixed duplicate drag item shown when configuring a route flow Interactive Powers - Streamline your business communications</description>
+    </item>
+    
     <item>
       <title>Web ACD v1.26.0</title>
       <link>https://blog.ivrpowers.com/post/updates/update-web-acd-1.26.0/</link>
@@ -15,6 +54,15 @@
       <guid>https://blog.ivrpowers.com/post/updates/update-web-acd-1.26.0/</guid>
       <description>Photo source: Interactive Powers Web ACD v1.26.0 We are pleased to announce that our new Web ACD v1.26.0 has been released for suitable production services. This new version adds Two-Factor Authentication (2FA) via email OTP to strengthen account security. All users with previous maintained versions can upgrade today. Please contact our support!
 ## [1.26.0] - 2026-07-10 ### Added - Added 2FA authentication via email OTP ### Fixed - Fixed error caused by spaces in trigger titles Interactive Powers - Streamline your business communications</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v4.4.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.4.0/</link>
+      <pubDate>Tue, 02 Jun 2026 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.4.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.4.0 has been released, suitable for Web Development and Mobile SDK. This new version adds new screen sharing events, media stream injection in the Videoroom module, a refreshDevices method in SplitClient, the facingMode option in videoRoom and a new ultra quality for the videoRoom and videoCall modules. The documentation is available at videortcjs.doc.ivrpowers.com/4.4.0. All users with previous maintained versions can upgrade today.</description>
     </item>
     
     <item>
@@ -38,6 +86,15 @@
     </item>
     
     <item>
+      <title>Video REC v2.17.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.17.0/</link>
+      <pubDate>Tue, 30 Dec 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.17.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.17.0 We are pleased to announce that our new Video REC v2.17.0 has been released for suitable production services. This new version adds &amp;ldquo;Remember Me&amp;rdquo; and &amp;ldquo;Continue as last user&amp;rdquo; options to the SSO login, adapts the SSO login flow for Video REC embedded in an iFrame and makes recordings filtering more flexible. All users with previous maintained versions can upgrade today. Please contact our support!</description>
+    </item>
+    
+    <item>
       <title>Web ACD v1.23.0</title>
       <link>https://blog.ivrpowers.com/post/updates/update-web-acd-1.23.0/</link>
       <pubDate>Mon, 10 Nov 2025 09:00:00 +0200</pubDate>
@@ -55,6 +112,25 @@
       <guid>https://blog.ivrpowers.com/post/updates/update-web-acd-1.22.0/</guid>
       <description>Photo source: Interactive Powers Web ACD v1.22.0 We are pleased to announce that our new Web ACD v1.22.0 has been released for suitable production services. This new version upgrades the platform to Node.js 18 LTS and fixes a database connection bottleneck that could block the application. All users with previous maintained versions can upgrade today. Please contact our support!
 ## [1.22.0] - 2025-10-10 ### Updated - Updated NodeJS runtime to v18 LTS - Updated application libraries to latest versions ### Fixed - A database connection bottleneck that could block the application - Correctly loaded the image of the disconnected modal even when there is not internet connection - Fixed a build error caused by the linter - Adjusted Buefy events to @update:modelValue, and improved layout height and dark theme table styles - A database queries race condition under certain circumstances Interactive Powers - Streamline your business communications</description>
+    </item>
+    
+    <item>
+      <title>Video REC v2.16.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.16.0/</link>
+      <pubDate>Wed, 27 Aug 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.16.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.16.0 We are pleased to announce that our new Video REC v2.16.0 has been released for suitable production services. This new version adds a Single Sign-On (SSO) login flow in a popup window and optimizes the authentication requests when the user is not logged in. All users with previous maintained versions can upgrade today. Please contact our support!
+## [2.16.0] - 2025-08-27 ### Added - Implemented SSO login flow with popup window and parent communication via `postMessage`.</description>
+    </item>
+    
+    <item>
+      <title>Video REC v2.15.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rec-2.15.0/</link>
+      <pubDate>Wed, 06 Aug 2025 09:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rec-2.15.0/</guid>
+      <description>Photo source: Interactive Powers Video REC v2.15.0 We are pleased to announce that our new Video REC v2.15.0 has been released for suitable production services. This new version improves the SAML Single Sign-On with query parameters, automatic user registration and service assignment via custom groups, and a cleanup of inactive users. It also adds new filters in the user management view and a recording download feature controlled per service. All users with previous maintained versions can upgrade today.</description>
     </item>
     
     <item>
@@ -117,6 +193,15 @@ ChangeLog Version 1.21.0:
       <description>Release Note We are pleased to announce that our new Web ACD v1.20.0 has been released for suitable production services. This new version includes a specific security fix for data channel recommendations. All users with previous maintained versions can upgrade today. Please contact our support!
 ChangeLog Version 1.20.0:
 ## [1.20.0] - 2024-08-27 ### Added - Visual feedback during the request of adding/removing agents from a queue ### Updated - Revamp of the Dashboard &amp;gt; Queues panel - Improved the Incoming Call modal - The SIP code for calls declined by an agent is now &amp;#34;486 Busy Here&amp;#34; ### Fixed - Correctly edited the &amp;#34;Leave when empty&amp;#34; parameter of a queue - Correctly paused an agent in a new queue when added if it was already paused - Queue triggers rendering issue when navigating between different ACD pages Interactive Powers - Streamline your business communications</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v4.3.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.3.0/</link>
+      <pubDate>Thu, 04 Jul 2024 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.3.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.3.0 has been released, suitable for Web Development and Mobile SDK. This new version adds an optional roomId when creating a Videoroom, the frameRate stream option in the splitClient, splitAgent, videoCall, videoMail and videoRoom modules and fixes the iOS orientation in recordings. It is aligned with Video RTC (Gateway WebRTC) v6.0.0. The documentation is available at videortcjs.</description>
     </item>
     
     <item>
@@ -186,6 +271,15 @@ ChangeLog Version 1.15.0:
     </item>
     
     <item>
+      <title>VideoRTC.js (API) v4.2.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.2.0/</link>
+      <pubDate>Tue, 03 Oct 2023 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.2.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.2.0 has been released, suitable for Web Development and Mobile SDK. This new version adds audio output devices detection and new replaceAudio, replaceAudioOutput and listDevices methods in the SplitClient module. It is aligned with Video RTC (Gateway WebRTC) v5.2.0. The documentation is available at videortcjs.doc.ivrpowers.com/4.2.0. All users with previous maintained versions can upgrade today. Please contact our support!</description>
+    </item>
+    
+    <item>
       <title>Video RTC (WebRTC) v5.2.0</title>
       <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-webrtc-5.2.0/</link>
       <pubDate>Tue, 03 Oct 2023 12:00:00 +0200</pubDate>
@@ -194,6 +288,16 @@ ChangeLog Version 1.15.0:
       <description>Release Note We are pleased to announce that our new Video RTC (Gateway WebRTC) v5.2.0 has been released for suitable production services. This new version includes a specific security fix for data channel recommendations. All users with previous maintained versions can upgrade today. Please contact our support!
 ChangeLog Version 5.2.0:
 ## [5.2.0] - 2023-10-03 ### Added - Added pulse effect as option to the Webclient buttons - Added option to store user data via URL param when recording a videomail - Added box-shadow effect to the webclient controls - Added option to enable recording in the Videocall usecase - Added possibility to configure a specific waiting video by name - Added unmute icon for waiting video when using Safari browser - Added Picture-in-Picture in the Webclient and SplitAgent usecases - Added option to display agent information via split agent url param plus adjusted video remote sizing in the Webclient - Added reconnect option for the Webclient - Added possibility to open the SplitAgent usecase without camera device - Added microphone and camera available checks before calling from the Webclient - Added device selection (audio/cam/speaker) in the Webclient during the call is active ### Changed - Updated local-state design in the webclient - Upgraded videortc font to v1.</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v4.1.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.1.0/</link>
+      <pubDate>Tue, 18 Jul 2023 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.1.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.1.0 has been released, suitable for Web Development and Mobile SDK. This new version adds a notify method (via DataChannel) and recording support to the Videocall module, plus new onDestroyed and onError connection events. The documentation is available at videortcjs.doc.ivrpowers.com/4.1.0. All users with previous maintained versions can upgrade today. Please contact our support!
+ChangeLog Version 4.1.0:</description>
     </item>
     
     <item>
@@ -274,6 +378,28 @@ ChangeLog Version 5.0.0:
     </item>
     
     <item>
+      <title>VideoRTC.js (API) v4.0.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.0.0/</link>
+      <pubDate>Wed, 12 Jan 2022 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-4.0.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v4.0.0 has been released, suitable for Web Development and Mobile SDK. This major version is aligned to the new generation of Video RTC (Gateway WebRTC) v5.X. The documentation is available at videortcjs.doc.ivrpowers.com/4.0.0. All users with previous maintained versions can upgrade today. Please contact our support!
+ChangeLog Version 4.0.0:
+## [4.0.0] - 2022-01-12 ### Changed - Aligned to the new generation of VideoGateway `v5.</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v3.5.0</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-3.5.0/</link>
+      <pubDate>Thu, 16 Dec 2021 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-3.5.0/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v3.5.0 has been released, suitable for Web Development and Mobile SDK. This new version adds the replaceVideo action to both the Videocall and Videoroom modules. The documentation is available at videortcjs.doc.ivrpowers.com/3.5.0. All users with previous maintained versions can upgrade today. Please contact our support!
+ChangeLog Version 3.5.0:
+## [3.5.0] - 2021-12-16 ### Added - Added `replaceVideo` action for both Videocall and Videoroom modules Interactive Powers - Streamline your business communications</description>
+    </item>
+    
+    <item>
       <title>Smart IVR v2.5</title>
       <link>https://blog.ivrpowers.com/post/updates/update-voicexml-ivr-2.5.0/</link>
       <pubDate>Mon, 29 Nov 2021 00:20:00 +0200</pubDate>
@@ -304,6 +430,17 @@ ChangeLog Version 1.11.0:
       <description>Release Note We are pleased to announce that our new Smart IVR 2.4.0 has been released for suitable production services. This new version includes a lot of improvements and new features. All users with previous maintained versions can upgrade today. Please contact our support!
 ChangeLog Version 2.4:
 ## [2.4.0] - 04-03-2021 ### Added - Added res_srtp Asterisk module to support RTP over SSL - Added &amp;lt;context&amp;gt; support for the &amp;lt;nlu&amp;gt; recognition ### Changed - General internal updates to the NLU logic ### Fixed - Fixed a couple of scenarios where the NLU result was not properly detected - Properly cleaned the CompletionQueue of the GRPC NLU Google session by performing the needed tasks explicitly- Memory leak on the interpreter engine Interactive Powers - Streamline your business communications</description>
+    </item>
+    
+    <item>
+      <title>VideoRTC.js (API) v3.4.1</title>
+      <link>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-3.4.1/</link>
+      <pubDate>Tue, 06 Apr 2021 13:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/update-video-rtc-js-3.4.1/</guid>
+      <description>Release Note We are pleased to announce that our API Framework for Javascript VideoRTC.js v3.4.1 has been released, suitable for Web Development and Mobile SDK. This maintenance version fixes the audio loss on iOS devices after switching the camera in the webclient. The documentation is available at videortcjs.doc.ivrpowers.com/3.4.1. All users with previous maintained versions can upgrade today. Please contact our support!
+ChangeLog Version 3.4.1:
+## [3.4.1] - 2021-04-06 ### Fixed - Audio loss in iOS after camera switch in the webclient Interactive Powers - Streamline your business communications</description>
     </item>
     
     <item>

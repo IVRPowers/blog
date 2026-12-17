@@ -6,7 +6,17 @@
     <description>Recent content in code on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 16 Aug 2018 10:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/code/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/code/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Add a Web Button in your Website!</title>
+      <link>https://blog.ivrpowers.com/post/updates/add-a-web-button-in-your-website/</link>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/post/updates/add-a-web-button-in-your-website/</guid>
+      <description>Photo source: Interactive Powers Add a Web Button in your Website! Some time ago we showed you How to Add a Webphone Button in your Website. Today we are pleased to announce its successor: the brand new IntPowers Call Button v1.0.0, a renewed button that lets your visitors start a Video Call, Voice Call or a Chat with your team from any page of your website.
+What&amp;rsquo;s new? One line of code: a single JavaScript file, no dependencies.</description>
+    </item>
+    
     <item>
       <title>Logging with Log Rotation</title>
       <link>https://blog.ivrpowers.com/post/coding/videortc-log-rotation/</link>
