@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-10-25T00:20:00+02:00"
-description = "Use Case"
+description = "Move a video call to a mobile device without hanging up"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Video Call switching to Mobile Device"

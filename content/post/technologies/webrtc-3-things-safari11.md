@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-10-13T13:09:34+02:00"
-description = "Technology Update"
+description = "Three things to know about WebRTC on Safari 11"
 draft = false
 tags = ["apple","webrtc","browser"]
 title = "3 Things you have to know about WebRTC on Apple Safari 11"

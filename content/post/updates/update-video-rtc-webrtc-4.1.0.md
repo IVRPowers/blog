@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-10-21T12:00:00+02:00"
-description = "Release Note"
+description = "Safari 12.1 support, autocall in Escalating and post-call redirects"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v4.1.0"

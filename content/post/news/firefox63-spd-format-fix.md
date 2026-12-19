@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2018-11-15T19:00:00+01:00"
-description = "Technology Update"
+description = "Firefox 63 changed SDP format: the fix for WebRTC calls"
 draft = false
 tags = ["screensharing","videortc","webrtc","rtc"]
 title = "Mozilla Firefox 63+ fix for SDP format"

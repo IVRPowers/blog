@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-02-19T15:00:00+01:00"
-description = "Technology Comparison"
+description = "VoiceXML or call flow diagrams: two ways to build an IVR, compared"
 draft = false
 tags = ["ivr","voicexml","call flow"]
 title = "Standard VoiceXML IVR vs Call Flow Diagram IVR"

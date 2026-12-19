@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-20T13:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC Video Calling: voice and video calls for any application"
 draft = false
 tags = ["videortc","webrtc", "rtmp"]
 title = "Video RTC · Video Calling"

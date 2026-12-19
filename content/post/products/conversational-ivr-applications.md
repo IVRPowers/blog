@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-04T13:30:00+02:00"
-description = "Smart IVR"
+description = "Conversational IVR applications to improve phone service"
 draft = false
 tags = ["voicexml", "ivr", "ivrpowers"]
 title = "Conversational IVR applications"

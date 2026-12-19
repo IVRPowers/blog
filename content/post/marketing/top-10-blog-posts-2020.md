@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-12-31T20:00:00+02:00"
-description = "Marketing"
+description = "Our 10 most read blog posts of 2020"
 draft = false
 tags = ["rtc","ivr","marketing"]
 title = "Top 10 most popular blog posts in 2020"

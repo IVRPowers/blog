@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2020-06-01T22:00:00+02:00"
-description = "Announcement"
+description = "Partnership to add real-time video to an e-learning platform"
 draft = false
 tags = ["partnership","videortc","news"]
 title = "Ubiquo Technologies and Interactive Powers announce Integration Partnership"

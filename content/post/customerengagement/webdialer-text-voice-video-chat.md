@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-01-26T21:00:00+02:00"
-description = "Live Chat Communications"
+description = "Web Dialer: escalate from text to voice to video on your website"
 draft = false
 tags = ["rtc","videortc","voice","videocall","livechat", "webrtc"]
 title = "Web Dialer · Escalating Text, Voice, Video."

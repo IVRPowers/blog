@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-07-28T13:13:47+02:00"
-description = "Best Practices & Trends"
+description = "Best practices for offering video chat as a support channel"
 draft = false
 tags = ["videochat","videoconferencing","businessstrategy","rtc","contactcenter","customerengagement","humaninteraction"]
 title = "Videochat Support Channel Recommendations"

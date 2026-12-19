@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-23T17:00:01+02:00"
-description = "Video CC"
+description = "Video, voice and chat in one agent workspace"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "Video Centric / Unified Communications"

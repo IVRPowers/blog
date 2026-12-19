@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2022-02-01T12:00:00+02:00"
-description = "Video CC KPI"
+description = "Key metrics to track in a video contact center"
 draft = false
 tags = ["rtc","videocc","callcenter","kpi","contactcenter"]
 title = "Video Call / Contact Center metrics (KPI)"

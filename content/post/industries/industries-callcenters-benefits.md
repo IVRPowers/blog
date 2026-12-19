@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-13T00:20:05+02:00"
-description = "Video RTC"
+description = "Benefits of adding video and omnichannel to the call center"
 draft = false
 tags = ["videortc","callcenters","contactcenter","videoconferencing"]
 title = "Call Centers · Benefits"

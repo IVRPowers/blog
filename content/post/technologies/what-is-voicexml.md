@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-06-12T00:20:05+02:00"
-description = "Technology Definition"
+description = "What VoiceXML is and how it is used to build voice applications"
 draft = false
 tags = ["voicexml","ivr"]
 title = "What is VoiceXML?"

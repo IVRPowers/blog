@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2019-11-12T17:00:00+02:00"
-description = "Voice over IP"
+description = "How WebRTC takes VoIP beyond the classic phone experience"
 draft = false
 tags = ["voip","webrtc","rtc"]
 title = "Why WebRTC makes VoIP services more attractive?"

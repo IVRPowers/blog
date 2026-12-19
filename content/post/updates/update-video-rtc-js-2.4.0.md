@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-08-03T12:00:00+02:00"
-description = "Release Note"
+description = "Custom SIP headers, scalable SPLIT methods and a new Videocall event"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v2.4.0"

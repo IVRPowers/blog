@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-12-01T12:00:00+02:00"
-description = "Release Note"
+description = "New events in the Videocall and SPLIT modules"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.2.0"

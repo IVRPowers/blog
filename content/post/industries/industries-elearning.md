@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-10-27T00:10:05+02:00"
-description = "Video RTC"
+description = "How real-time video and voice open up online learning"
 draft = false
 tags = ["videortc","elearning","videoconferencing"]
 title = "E-learning · Industry"

@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-07-04T20:00:00+02:00"
-description = "Cloud Hosting"
+description = "Our EU Store for CPaaS and SaaS communications services in Europe"
 draft = false
 tags = ["saas","businessstrategy", "cloud", "cpaas", "ecommerce"]
 title = "EU Store · Europe CPaaS"

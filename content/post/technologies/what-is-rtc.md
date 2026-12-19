@@ -1,7 +1,7 @@
 +++
 categories = ["echnologies"]
 date = "2017-06-12T00:20:05+02:00"
-description = "Technology Definition"
+description = "What real-time communications are and why they matter on the internet"
 draft = false
 tags = ["webrtc","rtc"]
 title = "What is RTC?"

@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2019-05-07T20:40:07+02:00"
-description = "Scaling up"
+description = "We're moving to a new office in Alcobendas, Madrid"
 draft = false
 tags = ["marketing","ivrpowers", "startup"]
 title = "We are moving to a new Office!"

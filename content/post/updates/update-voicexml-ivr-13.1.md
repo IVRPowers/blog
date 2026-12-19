@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2017-06-15T00:20:05+02:00"
-description = "Release Note"
+description = "Paginated CDR results, extras module install and a security fix"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v1.3"

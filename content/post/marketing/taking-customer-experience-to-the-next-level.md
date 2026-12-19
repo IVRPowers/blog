@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-23T00:21:30+02:00"
-description = "Video Call Center"
+description = "Bring human-to-human service into the digital world with video"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Taking Customer Experience to the Next Level"

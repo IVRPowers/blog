@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-03-25T12:00:00+02:00"
-description = "Release Note"
+description = "Screen sharing in the webclient, links in chat and SPLIT Reverse"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v4.2.0"

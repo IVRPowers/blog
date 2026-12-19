@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2019-02-10T15:00:00+02:00"
-description = "Product Data sheet"
+description = "VoiceXML IVR is built on open standards for voice applications"
 draft = true
 tags = ["voicexml","ivr"]
 title = "VoiceXML IVR · Open Standards"

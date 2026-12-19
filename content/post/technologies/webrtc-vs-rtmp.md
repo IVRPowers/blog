@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2019-01-29T16:00:00+02:00"
-description = "Video RTC platforms"
+description = "RTMP and WebRTC compared: features and how to move forward"
 draft = false
 tags = ["rtc","rtmp","webrtc","videortc"]
 title = "Video Gateway: RTMP & WebRTC comparison"

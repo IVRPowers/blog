@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-10-18T12:58:21+02:00"
-description = "Improving Customer Experience"
+description = "Why companies should move to web and mobile RTC applications"
 draft = false
 tags = ["webrtc","mobileapp","custexp","videocall","voicecall"]
 title = "It's time for companies to use Web and Mobile RTC Applications"

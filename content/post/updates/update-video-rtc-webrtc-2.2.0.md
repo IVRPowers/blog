@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2017-07-27T09:00:00+02:00"
-description = "Release Note"
+description = "Watchdog, autocall from the URL and logo overprint in the webclient"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v2.2"

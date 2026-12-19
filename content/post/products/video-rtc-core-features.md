@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-17T09:30:00+02:00"
-description = "Video Real-Time Communications"
+description = "Overview of the core features in the Video RTC suite"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC · Core Features"

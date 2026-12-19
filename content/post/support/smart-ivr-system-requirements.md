@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2020-01-11T12:00:00+02:00"
-description = "Live Communications"
+description = "Server, OS and network requirements to deploy Smart IVR"
 draft = false
 tags = ["support","smartivr", "ivr", "voicexml"]
 title = "Smart IVR: System Requirements"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-12-10T16:00:00+02:00"
-description = "Solution Update"
+description = "Virgo stats: administrators can view and export call metrics"
 draft = false
 tags = ["solution","rtc","business"]
 title = "Virgo · Stats"

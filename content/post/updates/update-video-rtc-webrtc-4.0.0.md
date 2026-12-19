@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-03-12T12:00:00+02:00"
-description = "Release Note"
+description = "Video RTC 4.0: new Escalating, Tester and Remote Viewer use cases"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v4.0.0"

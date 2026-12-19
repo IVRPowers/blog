@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-12-01T09:03:53+01:00"
-description = "Market Trend"
+description = "Survey: 79% of consumers want to contact businesses online"
 draft = false
 tags = ["trend","custexp","businessstrategy","rtc"]
 title = "79% of Consumers Want the Opportunity to Contact Businesses Online"

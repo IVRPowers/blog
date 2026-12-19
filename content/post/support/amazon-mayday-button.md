@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2017-06-16T10:42:26+02:00"
-description = "Human Touch in Customer Services"
+description = "One-tap live video help on the device: lessons for customer service"
 draft = false
 tags = ["marketing","businessstrategy", "custexp", "livechat"]
 title = "Amazon's Mayday Button. The Road to the Future"

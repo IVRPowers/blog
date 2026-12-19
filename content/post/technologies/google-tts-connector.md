@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2019-09-03T12:00:00+01:00"
-description = "Text-to-Speech"
+description = "Cloud text-to-speech connector for Smart IVR: voices and features"
 draft = false
 tags = ["ivr","tts","speech","api","google"]
 title = "Google TTS connector"

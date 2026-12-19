@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2020-11-26T09:00:00+02:00"
-description = "Season Greetings"
+description = "Thanksgiving 2020: thank you to our customers and partners"
 draft = false
 tags = ["marketing","ivrpowers", "startup"]
 title = "Happy Thanksgiving!"

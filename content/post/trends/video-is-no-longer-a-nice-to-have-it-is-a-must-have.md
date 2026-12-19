@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2020-04-05T22:00:00+02:00"
-description = "Digital Transformation Trends"
+description = "After COVID-19, video became a must-have for customer service"
 draft = false
 tags = ["marketing","videochat","livechat","businesstrends","humaninteraction","covid19"]
 title = "Video is no longer a 'nice to have', it's a must have."

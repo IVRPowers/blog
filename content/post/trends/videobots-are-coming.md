@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-11-08T22:00:00+01:00"
-description = "Trends"
+description = "Human-like video AI agents are closer than you may think"
 draft = false
 tags = ["videortc","trends","videobot","voicebot"]
 title = "Videobots are coming…"

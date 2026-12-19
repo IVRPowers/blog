@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-05T20:30:00+02:00"
-description = "Video RTC"
+description = "Real-time communications applications for online business"
 draft = false
 tags = ["webrtc", "rtc", "ivrpowers"]
 title = "Real-Time Communications applications"

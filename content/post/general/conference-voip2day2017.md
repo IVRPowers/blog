@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-11-10T12:14:39+01:00"
-description = "VoIP2DAY2017 Conferences"
+description = "Our VoIP2Day 2017 talk: how cloud APIs are changing VoIP"
 draft = false
 tags = ["ivrpowers","webrtc","api","voip2day","businesstrends"]
 title = "The Cloud API Revolution is Coming to VoIP"

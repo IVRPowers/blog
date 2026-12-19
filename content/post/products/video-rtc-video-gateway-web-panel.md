@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-08-21T9:00:00+02:00"
-description = "Video Gateway"
+description = "Web Panel: manage logs and settings of your Video RTC gateway"
 draft = false
 tags = ["rtc","videortc","cpaas"]
 title = "Video RTC · Web Panel"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2019-02-21T00:00:00+02:00"
-description = "Reborn to become conversational"
+description = "VoiceXML IVR 2.0: our IVR rebuilt to be conversational"
 draft = false
 tags = ["ivr","voicexml"]
 title = "VoiceXML IVR 2.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2023-02-02T12:00:00+02:00"
-description = "Release Note"
+description = "New custom module method, Google Translate disabled and font updates"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.14.0"

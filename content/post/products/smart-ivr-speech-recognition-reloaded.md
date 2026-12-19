@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-02-28T15:00:00+02:00"
-description = "ASR Connectors"
+description = "More speech recognition protocols for faster, more accurate IVRs"
 draft = false
 tags = ["voicexml","ivr","asr","nlu"]
 title = "Smart IVR · Speech Recognition Reloaded"

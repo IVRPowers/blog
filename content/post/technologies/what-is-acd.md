@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2021-08-23T00:20:05+02:00"
-description = "Technology Definition"
+description = "What an Automatic Call Distributor does and how it routes calls and video"
 draft = false
 tags = ["ivr","rtc","acd"]
 title = "What is ACD?"

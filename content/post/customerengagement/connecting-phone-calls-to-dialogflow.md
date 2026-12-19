@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-02-29T19:00:00+02:00"
-description = "Questions & Answers"
+description = "Q&A: connecting phone calls to a conversational AI agent through Smart IVR"
 draft = false
 tags = ["ivr","voicebot","custexp","AI"]
 title = "Connecting Phone Calls to DialogFlow"

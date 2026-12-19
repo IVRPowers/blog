@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-11-28T21:00:00+02:00"
-description = "Technology Update"
+description = "Which desktop web browsers support Video RTC"
 draft = false
 tags = ["webrtc","videortc", "safari", "apple"]
 title = "Desktop Web Browsers for Video RTC"

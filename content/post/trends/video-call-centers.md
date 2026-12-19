@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-07-07T16:15:59+02:00"
-description = "Video Call Centers for a Better CX"
+description = "Why video in the contact center is here to stay"
 draft = false
 tags = ["custexp","livechat","videochat","marketing", "businessstrategy","contactcenter","startup"]
 title = "Contact Centers should Know Video is Here to Stay"

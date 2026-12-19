@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-11-17T09:14:56+01:00"
-description = "Business Cases"
+description = "How real-time video makes interactive kiosks more useful"
 draft = false
 tags = ["kiosk","webrtc","custexp"]
 title = "Interactive Kiosks: RTC Technology to Boost your Business"

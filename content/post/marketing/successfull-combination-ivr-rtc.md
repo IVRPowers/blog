@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-07-15T00:18:00+02:00"
-description = "Technology Trend"
+description = "IVR plus RTC: better customer experience at lower telecom cost"
 draft = false
 tags = ["ivr","rtc","cx"]
 title = "A Successful Combination for Business: IVR + RTC"

@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare"]
 date = "2017-11-23T10:10:39+01:00"
-description = "RTC for Pediatric Care"
+description = "Telemedicine at school: real-time video for pediatric care"
 draft = false
 tags = ["healthcare","videortc","telemedicine","telehealth"]
 title = "Telemedicine at School"

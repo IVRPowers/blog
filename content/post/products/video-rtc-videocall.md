@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-09-11T13:00:00+02:00"
-description = "Use Case"
+description = "Videocall: peer-to-peer video for websites, mobile apps and kiosks"
 draft = false
 tags = ["videortc","webrtc", "videocall"]
 title = "Video RTC · Videocall"

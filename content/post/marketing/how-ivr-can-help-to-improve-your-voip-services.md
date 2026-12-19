@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2019-11-12T18:00:00+02:00"
-description = "Voice over IP"
+description = "How an IVR makes VoIP services more useful to callers"
 draft = false
 tags = ["voip","ivr","ia"]
 title = "How IVR can help to improve your VoIP services?"

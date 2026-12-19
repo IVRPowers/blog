@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-10-25T00:18:00+02:00"
-description = "Use Case"
+description = "Scan a QR code in store to video call the contact center"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Scan to Video Call with QR code"

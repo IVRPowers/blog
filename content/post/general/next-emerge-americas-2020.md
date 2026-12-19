@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2020-03-01T10:00:00+02:00"
-description = "Next Innovation Event"
+description = "Meet Interactive Powers at eMerge Americas 2020 in Miami Beach"
 draft = false
 tags = ["ivrpowers","marketing","miami","event"]
 title = "Interactive Powers at next eMerge Americas 2020"

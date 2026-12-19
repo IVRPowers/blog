@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-10-30T12:07:08+02:00"
-description = "Business Cases"
+description = "Which businesses benefit most from video-enabled interactive kiosks"
 draft = false
 tags = ["kiosk","webrtc","custexp"]
 title = "Which Businesses could benefit more from Interactive Kiosks?"

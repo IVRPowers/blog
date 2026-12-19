@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-06-14T13:32:54+02:00"
-description = "Marketing Trends"
+description = "Why demand for real-time communications keeps growing in business"
 draft = false
 tags = ["marketing","webrtc", "businessstrategy"]
 title = "The increasing Business of Real-Time Communications"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-06-21T00:20:05+02:00"
-description = "Technology Definition"
+description = "What SPLIT is: separating video and voice to reuse your call center"
 draft = false
 tags = ["webrtc","rtmp", "rtc", "cctr", "split"]
 title = "What is SPLIT?"

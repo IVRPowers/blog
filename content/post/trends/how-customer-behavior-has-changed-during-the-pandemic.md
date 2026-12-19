@@ -4,7 +4,7 @@ date = "2021-10-24T11:00:00+02:00"
 draft = false
 tags = ["custexp","videochat","marketing", "businessstrategy","contactcenter"]
 title = "How customer behavior has changed during the pandemic?"
-description = "Video CC for a better CX"
+description = "How the pandemic changed what customers expect from customer service"
 image = "/postimages/trends/slides-2021-10.003.jpeg"
 comments = true
 +++

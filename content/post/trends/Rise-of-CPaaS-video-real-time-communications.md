@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-02-02T10:46:54+01:00"
-description = "Communications Trends"
+description = "Why businesses are adopting CPaaS for real-time video"
 draft = false
 tags = ["cpaas","videortc","businessstrategy","telehealth"]
 title = "The Rise of CPaaS for Video Real-Time Communications in Businesses"

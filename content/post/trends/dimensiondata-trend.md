@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-25T11:30:18+02:00"
-description = "Market Trend"
+description = "Research: contact centers plan to add video chat for customer engagement"
 draft = false
 tags = ["trend","custexp", "videochat"]
 title = "Dimension Data: Contact Centers expect to deploy Video Chat for Customer Engagement"

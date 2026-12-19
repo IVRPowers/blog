@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2017-06-16T00:20:05+02:00"
-description = "Release Note"
+description = "HD video option, URL parameters for webphones and dynamic SPLIT names"
 draft = false
 tags = ["rtmp","rtc", "ivrpowers","changelog"]
 title = "Video RTC (RTMP) v1.2"

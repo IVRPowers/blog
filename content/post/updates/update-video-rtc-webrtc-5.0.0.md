@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2022-01-13T12:00:00+02:00"
-description = "Release Note"
+description = "5th generation gateway: Tester auto-checks, agent advice and flip camera"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v5.0.0"

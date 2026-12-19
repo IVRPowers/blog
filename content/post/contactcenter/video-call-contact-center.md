@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-22T12:00:01+02:00"
-description = "Video CC"
+description = "Manage one-to-one transactional video calls from your contact center"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "Video Call / Contact Center"

@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-05T00:21:00+02:00"
-description = "Use Case"
+description = "Turn live stream viewers into one-to-one video calls with sales"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Live Streaming with Video Call Queueing"

@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-10-23T00:08:30+02:00"
-description = "Video RTC"
+description = "How live video helps online shoppers talk to a person before buying"
 draft = false
 tags = ["videortc","ecommerce","businessstrategy","videoconferencing"]
 title = "E-commerce · Industry"

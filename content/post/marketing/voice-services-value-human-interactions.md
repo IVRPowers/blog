@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-07-22T20:00:00+02:00"
-description = "Marketing"
+description = "Automation should raise the value of human interactions, not replace them"
 draft = false
 tags = ["ivr","rtc", "contactcenter", "trends"]
 title = "Voice services are driven to increase the value of human interactions."

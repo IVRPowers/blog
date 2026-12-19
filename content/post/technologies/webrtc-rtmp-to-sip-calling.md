@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-07-09T00:20:05+02:00"
-description = "Technology Approach"
+description = "Calling from a web browser to your IVR or PBX over SIP"
 draft = false
 tags = ["webrtc","rtmp", "rtc", "cctr", "voip","sip"]
 title = "Web Browser to SIP Calling?"

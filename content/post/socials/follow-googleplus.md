@@ -1,7 +1,7 @@
 +++
 categories = ["socials"]
 date = "2017-08-14T22:00:00+02:00"
-description = "Social Networks"
+description = "Follow Interactive Powers on Google+"
 draft = false
 tags = ["rtc", "ivr", "ivrpowers"]
 title = "Interactive Powers is on Google+"

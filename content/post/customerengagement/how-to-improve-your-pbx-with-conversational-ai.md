@@ -1,7 +1,7 @@
 +++
 categories = ["customer engagement"]
 date = "2020-02-09T18:00:00+02:00"
-description = "Customer Engagement"
+description = "How conversational AI can modernize the menus of your PBX"
 draft = false
 tags = ["ivr","telephony","pbx","voicebot","ai"]
 title = "How to improve your PBX with Conversational AI?"

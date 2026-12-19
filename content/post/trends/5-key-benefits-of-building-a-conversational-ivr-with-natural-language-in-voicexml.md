@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-02-21T18:00:00+01:00"
-description = "Voice Automation & AI"
+description = "Five benefits of a conversational IVR with natural language in VoiceXML"
 draft = false
 tags = ["rtc","video","cctr","video contact center"]
 title = "5 Key Benefits of Building a Conversational IVR with Natural Language in VoiceXML"

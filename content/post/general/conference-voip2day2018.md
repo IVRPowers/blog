@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2018-11-07T20:00:00+01:00"
-description = "VoIP2DAY2018 Conferences"
+description = "Join our VoIP2Day 2018 talk on communications platform as a service"
 draft = false
 tags = ["ivrpowers","webrtc","api","voip2day","businesstrends"]
 title = "Join us at VoIP2Day to talk about Communications Platform as a Service"

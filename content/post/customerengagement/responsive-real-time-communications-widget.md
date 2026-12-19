@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-01-26T21:00:00+02:00"
-description = "Web & Mobile Widget"
+description = "How to build responsive chat, voice and video widgets for your site"
 draft = false
 tags = ["rtc","videortc","videocall","livechat","webrtc","voice"]
 title = "Build memorable responsive Real-Time Communications Widgets."

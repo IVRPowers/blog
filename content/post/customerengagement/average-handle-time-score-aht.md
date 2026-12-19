@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2022-01-27T21:00:00+02:00"
-description = "Video CC KPI"
+description = "What AHT measures and how it differs between phone and video calls"
 draft = false
 tags = ["rtc","videocc","callcenter","kpi","contactcenter"]
 title = "Average Handle Time  Score (AHT)"

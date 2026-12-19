@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-07-19T13:10:11+02:00"
-description = "Digital Transformation Trends"
+description = "Why emotion still decides customer experience in digital channels"
 draft = false
 tags = ["custexp","businessstrategy","contactcenter","customerengagement","humaninteraction"]
 title = "The Secret is the Emotion"

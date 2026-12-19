@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-01-04T01:00:00+02:00"
-description = "Natual Language Understanding"
+description = "What natural language understanding is and how it changes service"
 draft = false
 tags = ["ivr","nlu","customerengagement","humaninteraction"]
 title = "What is NLU?"

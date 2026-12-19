@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-12-14T12:45:01+01:00"
-description = "Video RTC"
+description = "Field services use cases: remote expert help over video"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Field Services · Business Cases"

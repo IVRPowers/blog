@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2023-04-14T16:00:00+02:00"
-description = "Key Feature"
+description = "Picture-in-picture lets agents keep the customer in view while multitasking"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "videortc"]
 title = "Video RTC · Picture-in-Picture"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2021-09-30T12:00:00+02:00"
-description = "Release Note"
+description = "Agent autoanswer, supervisor permissions and call alerts in the background"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.11.0"

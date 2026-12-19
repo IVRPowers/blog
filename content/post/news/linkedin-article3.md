@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-09-27T12:04:26+02:00"
-description = "Advanced Channels to Improve your Business"
+description = "How video is transforming customer support in contact centers"
 draft = false
 tags = ["webrtc","ivr","custexp","videortc"]
 title = "Video is Transforming Contact Centers"

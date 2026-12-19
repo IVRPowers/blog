@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-09-28T11:06:30+02:00"
-description = "Request your demo"
+description = "Request a demo of VoiceXML IVR in our showroom"
 draft = false
 tags = ["ivrpowers", "showroom"]
 title = "Showroom · VoiceXML IVR"

@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2019-02-20T00:18:00+02:00"
-description = "Conversational IVR"
+description = "How natural language understanding replaces menus in IVRs and chatbots"
 draft = false
 tags = ["ivr","chatbot","cx","nlu"]
 title = "What is NLU for Chatbots?"

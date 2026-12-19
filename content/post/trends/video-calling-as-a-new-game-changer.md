@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-07-21T22:00:00+01:00"
-description = "Video RTC"
+description = "Consumers welcome video calls with brands, from banking to retail"
 draft = false
 tags = ["videortc","trends","videocall","cx"]
 title = "Video Calling, as a new game changer"

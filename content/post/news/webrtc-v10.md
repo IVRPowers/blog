@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2021-01-29T13:09:34+02:00"
-description = "Market News"
+description = "WebRTC becomes an official W3C Recommendation and IETF standard"
 draft = false
 tags = ["trend","webrtc","rtc"]
 title = "WebRTC becomes a W3C Recommendation and IETF standards."

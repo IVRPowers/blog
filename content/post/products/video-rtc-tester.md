@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-08-29T9:00:00+02:00"
-description = "Use Cases"
+description = "Tester: check the device and network before a video call"
 draft = false
 tags = ["solution","rtc","business","videocall", "webrtc"]
 title = "Video RTC · Tester"

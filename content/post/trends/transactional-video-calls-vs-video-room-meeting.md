@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-03-08T15:00:00+01:00"
-description = "Video Communications Trends"
+description = "One-to-one transactional video calls vs group video rooms in operations"
 draft = false
 tags = ["rtc","video","cctr","videortc","videocall"]
 title = "Operational differences between transactional video calls and video room meetings"

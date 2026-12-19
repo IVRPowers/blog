@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-12-27T12:00:00+02:00"
-description = "Solution Update"
+description = "Background blur in the browser for agents, with no plugins"
 draft = false
 tags = ["solution","rtc","business"]
 title = "Video RTC · Background Blur"

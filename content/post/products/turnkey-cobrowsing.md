@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-10-12T15:00:00+02:00"
-description = "Turnkey Solution"
+description = "Add co-browsing to customer interactions with a turnkey service"
 draft = false
 tags = ["turnkey","rtc","videortc"]
 title = "Video RTC · CoBrowsing"

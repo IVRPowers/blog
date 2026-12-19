@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2019-02-17T20:00:00+02:00"
-description = "Rebuilding Digital Interactions"
+description = "Video RTC 4.0 nightly: an early look at the fourth generation"
 draft = false
 tags = ["rtc","videortc"]
 title = "Video RTC 4.0 Nightly!"

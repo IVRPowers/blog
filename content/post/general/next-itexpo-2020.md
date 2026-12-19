@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2020-02-06T20:00:00+02:00"
-description = "Next #TechSuperShow"
+description = "Meet Interactive Powers at ITEXPO 2020 in Fort Lauderdale, Feb 11–14"
 draft = false
 tags = ["ivrpowers","marketing","miami","TechSuperShow"]
 title = "ITEXPO 2020"

@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2023-09-28T12:00:01+02:00"
-description = "Video CC"
+description = "How video call centers bring face-to-face help to customer support"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "The Rise of Video Call Centers"

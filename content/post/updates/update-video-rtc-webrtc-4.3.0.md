@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2021-02-04T12:00:00+02:00"
-description = "Release Note"
+description = "New SIPClient use case, video in Remote Viewer and webclient file sharing"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v4.3.0"

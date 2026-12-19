@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-29T11:30:18+02:00"
-description = "Market Trend"
+description = "Most callers still use the voice channel for self-service"
 draft = false
 tags = ["trend","ivr"]
 title = "Forrester: Voice Channel as Self-service"

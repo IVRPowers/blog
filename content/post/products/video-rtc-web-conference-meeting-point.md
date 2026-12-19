@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-25T15:00:00+02:00"
-description = "Turnkey Solution"
+description = "Meeting Point: secure online business meetings with OAuth sign-in"
 draft = false
 tags = ["turnkey","rtc","videortc"]
 title = "Video RTC · Meeting Point"

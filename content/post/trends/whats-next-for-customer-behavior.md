@@ -4,7 +4,7 @@ date = "2021-10-24T12:00:00+02:00"
 draft = false
 tags = ["custexp","livechat","videochat","marketing", "businessstrategy","contactcenter"]
 title = "What’s next for customer behavior?"
-description = "Video CC for a better CX"
+description = "After the pandemic: safe, convenient service and hyper-personalization"
 image = "/postimages/trends/slides-2021-10.002.jpeg"
 comments = true
 +++

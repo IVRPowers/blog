@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-05-15T10:00:00+02:00"
-description = "Release Note"
+description = "Remote Viewer extension, SPLIT call transfer and WebRTC checks"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v3.2"

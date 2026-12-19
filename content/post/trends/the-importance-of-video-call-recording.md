@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-02-21T15:00:00+01:00"
-description = "Video Contact Center"
+description = "Why recording video calls matters in customer support, and how to do it"
 draft = false
 tags = ["rec","video","cctr"]
 title = "The importance of Video Call Recording for online customer support"

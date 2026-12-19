@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2018-01-10T01:00:00+01:00"
-description = "Video RTC"
+description = "Benefits of real-time video for professional services and sales"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Professional Services · Benefits"

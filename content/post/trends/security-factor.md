@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-09-26T12:06:30+02:00"
-description = "Business Trend"
+description = "Security, the top concern when deploying real-time communications"
 draft = false
 tags = ["security","webrtc","data","businesstrategy","srtp"]
 title = "Real-Time Communications: The Security Factor"

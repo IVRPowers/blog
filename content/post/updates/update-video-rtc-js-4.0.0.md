@@ -4,7 +4,7 @@ date = "2022-01-12T13:00:00+02:00"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "VideoRTC.js (API) v4.0.0"
-description = "Aligned to the new generation of Video Gateway v5.X"
+description = "Major version aligned with the new Video RTC (Gateway WebRTC) 5.x"
 image = "/postimages/updates/ivrpowers-posts-01.101.jpeg"
 comments = true
 +++

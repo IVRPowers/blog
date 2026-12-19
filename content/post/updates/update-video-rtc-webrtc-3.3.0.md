@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-09-15T12:00:00+02:00"
-description = "Release Note"
+description = "Log rotation, improved Videocall UX and an updated gateway core"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v3.3"

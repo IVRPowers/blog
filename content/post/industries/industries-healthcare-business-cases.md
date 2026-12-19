@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-10-24T00:20:05+02:00"
-description = "Video RTC"
+description = "Telehealth use cases: e-visits, follow-ups and remote consultations"
 draft = false
 tags = ["videortc","telehealth","healthcare","videoconferencing"]
 title = "Healthcare · Business Cases"

@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-11-10T20:30:18+02:00"
-description = "Market Trend"
+description = "The rise of public cloud API services and what drives it"
 draft = false
 tags = ["trend","custexp", "api"]
 title = "The Rise of Public Cloud API Services"

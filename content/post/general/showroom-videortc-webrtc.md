@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-09-18T00:00:30+02:00"
-description = "Request your demo"
+description = "Request a demo of the Video RTC Gateway (WebRTC) in our showroom"
 draft = false
 tags = ["ivrpowers", "showroom"]
 title = "Showroom · Video RTC Gateway (WebRTC)"

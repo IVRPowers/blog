@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-01T14:00:00+02:00"
-description = "Technology Update"
+description = "Video RTC and VideoRTC.js now support the new Chromium-based Edge"
 draft = false
 tags = ["webrtc","videortc", "edge", "microsoft"]
 title = "Announcing Microsoft Edge support for Video RTC"

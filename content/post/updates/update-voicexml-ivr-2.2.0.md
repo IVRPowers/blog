@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-04-10T00:20:00+02:00"
-description = "Release Note"
+description = "New nlu element for natural language and stability fixes"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.2"

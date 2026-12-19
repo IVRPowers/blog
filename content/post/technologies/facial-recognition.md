@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-12-05T09:28:03+01:00"
-description = "Biometric Identification for Video RTC"
+description = "Facial recognition plugins for identity checks in video calls"
 draft = false
 tags = ["biometrics","videoconferencing","rtc"]
 title = "Video ID · Facial Recognition Plugins"

@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2017-08-16T12:14:46+02:00"
-description = "Video RTC for Online Shopping"
+description = "How real-time video can improve the online shopping experience"
 draft = false
 tags = ["custexp","support","rtc","livechat","humaninteraction"]
 title = "Let's E-commerce become a Better Customer Experience"

@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2017-08-03T13:49:40+02:00"
-description = "Video RTC for Remote Assistance"
+description = "Live video calls for insurance claims: the agent sees the damage"
 draft = false
 tags = ["custexp","livechat","videochat","support","webrtc","businessstrategy"]
 title = "Live Video Calling: The New Eye Witness for Insurance Companies"

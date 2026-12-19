@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-08-02T21:00:00+02:00"
-description = "Use Case"
+description = "Retail use case: customers scan a QR code to start a video call"
 draft = true
 tags = ["rtc","videortc","voice","videocall", "webrtc"]
 title = "Video Calls · QR Code (Retail Store)"

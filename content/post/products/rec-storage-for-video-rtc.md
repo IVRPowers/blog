@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-10-25T21:00:00+02:00"
-description = "Video Recording for Call Centers"
+description = "REC Storage: elastic, secure cloud storage for video call recordings"
 draft = false
 tags = ["cpaas", "recording", "cloud","videortc"]
 title = "Video RTC · REC Storage"

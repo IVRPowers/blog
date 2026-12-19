@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-10-21T12:00:00+02:00"
-description = "Release Note"
+description = "Safari 12.1 support and a recording fix for transferred SPLIT calls"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.1.0"

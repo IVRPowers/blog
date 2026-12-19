@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-09-28T11:05:38+02:00"
-description = "Improve Efficiency and Brand Loyalty"
+description = "What an interactive kiosk is and how it serves customers in public spaces"
 draft = false
 tags = ["kiosk","custexp"]
 title = "What is a Kiosk?"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-03-25T13:00:00+02:00"
-description = "Release Note"
+description = "SIP messages in SPLIT Client and a resolution option for video"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.3.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare"]
 date = "2017-07-26T10:26:53+02:00"
-description = "Benefits of RTC for Healthcare"
+description = "How telehealth saves time and widens access to care"
 draft = false
 tags = ["healthcare","mobility", "telehealth","telemedicine"]
 title = "Telehealth: Time-Saver, Better Access and More Services"

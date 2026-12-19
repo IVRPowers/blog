@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-04T20:00:00+02:00"
-description = "Live Communications"
+description = "How to add a video channel to your existing call center"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "How to add a Video Channel to your existing Contact Center?"

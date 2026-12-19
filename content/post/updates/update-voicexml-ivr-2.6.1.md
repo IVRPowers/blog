@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2022-03-28T00:20:00+02:00"
-description = "Release Note"
+description = "Maintenance fix for channel audio format handling"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.6.1"

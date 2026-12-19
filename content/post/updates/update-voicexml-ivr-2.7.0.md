@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2022-11-03T00:20:00+02:00"
-description = "Release Note"
+description = "Speech inputs longer than 10 seconds and an NLU audio capture fix"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.7"

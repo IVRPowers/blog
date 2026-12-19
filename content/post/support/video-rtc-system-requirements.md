@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2020-01-11T12:00:00+02:00"
-description = "Live Communications"
+description = "Server, OS and network requirements to deploy Video RTC"
 draft = false
 tags = ["support","videortc","rtc","webrtc"]
 title = "Video RTC: System Requirements"

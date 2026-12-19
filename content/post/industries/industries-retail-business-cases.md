@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-15T13:45:09+01:00"
-description = "Video RTC"
+description = "Retail use cases: remote experts and video support for shoppers"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Retail · Business Cases"

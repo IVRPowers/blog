@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare"]
 date = "2017-07-05T13:39:50+02:00"
-description = "Convenient, Efficient & Cost-Saver"
+description = "How real-time video is bringing doctor appointments online"
 draft = false
 tags = ["healthcare","telemedicine","livechat","mhealth","rtc","telehealth","videochat"]
 title = "Your Next Doctor's Appointment will be Online"

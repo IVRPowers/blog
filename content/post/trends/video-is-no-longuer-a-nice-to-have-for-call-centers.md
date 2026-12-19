@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2019-04-02T22:00:00+02:00"
-description = "Digital Transformation Trends"
+description = "Why call centers should start moving phone service to video now"
 draft = false
 tags = ["marketing","videochat","livechat","businesstrends","humaninteraction"]
 title = "Video is no longer a 'nice to have' for Call Centers"

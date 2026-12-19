@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-17T00:18:30+02:00"
-description = "Webinar"
+description = "Webinar: how to sell more by video in COVID-19 times"
 draft = false
 tags = ["webinar","event","video","sales"]
 title = "Salesland Webinar Event"

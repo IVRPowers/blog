@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-31T10:30:18+02:00"
-description = "Market Trend"
+description = "Forecast: 1 in 5 large companies will deploy video chat for customers"
 draft = false
 tags = ["trend","custexp", "videochat"]
 title = "Gartner: 20 percent of Global Businesses will deploy Video Chat for Customer Engagement"

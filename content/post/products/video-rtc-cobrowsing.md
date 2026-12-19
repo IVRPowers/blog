@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-10-08T12:00:00+02:00"
-description = "Product Data sheet"
+description = "CoBrowsing: agents guide users as they browse your website"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC · CoBrowsing"

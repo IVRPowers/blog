@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-04T14:00:00+02:00"
-description = "Video Call (Inbound / Outbound)"
+description = "Peer-to-peer: video calls directly between browsers and devices"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "What is Peer-to-Peer?"

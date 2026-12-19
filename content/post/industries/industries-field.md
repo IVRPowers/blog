@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-20T12:44:39+01:00"
-description = "Video RTC"
+description = "How video collaboration makes field service teams more effective"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Field Services · Industry"

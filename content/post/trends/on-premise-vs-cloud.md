@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-10-30T22:00:00+01:00"
-description = "Video RTC"
+description = "On-premises or cloud: choosing where to run real-time video"
 draft = false
 tags = ["videortc","trends","cloud"]
 title = "On Premise vs Cloud"

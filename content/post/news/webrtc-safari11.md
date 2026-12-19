@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-09-29T13:09:34+02:00"
-description = "Limits and Possibilities"
+description = "WebRTC on Safari 11 for macOS and iOS: what works and what doesn't"
 draft = false
 tags = ["apple","webrtc","browser"]
 title = "WebRTC on Safari11 for MacOS and iOS"

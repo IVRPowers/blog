@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2020-06-01T12:00:05+02:00"
-description = "Announcement"
+description = "Video RTC is now available on a leading contact center marketplace"
 draft = false
 tags = ["partnership","videortc","news"]
 title = "Interactive Powers announces Video RTC integration with Genesys Cloud™"

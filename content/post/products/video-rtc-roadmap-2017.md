@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-07T23:22:18+02:00"
-description = "Product Roadmap"
+description = "What's coming to Video RTC (WebRTC) in 2017"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC (WebRTC) Roadmap 2017!"

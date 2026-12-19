@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-11-01T19:30:00+02:00"
-description = "Key Feature"
+description = "Video Call Transfer: pass a live video call to another agent"
 draft = false
 tags = ["rtc","call center","videocall", "webrtc"]
 title = "Video RTC · Call Transfer"

@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2018-11-05T12:00:00+01:00"
-description = "itSMF VISION18 Event"
+description = "Recap of our talk on voicebots and service desk automation at VISION18"
 draft = false
 tags = ["ivrpowers","exevi","event","voicebots"]
 title = "Thank you, Exevi!"

@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-09-07T22:00:00+02:00"
-description = "Market Trend"
+description = "Market forecast: the IVR market will grow around 13% through 2021"
 draft = false
 tags = ["trend","custexp", "ivr","voicexml"]
 title = "Technavio: IVR market, will see a growth of around 13% between this year, and 2021"

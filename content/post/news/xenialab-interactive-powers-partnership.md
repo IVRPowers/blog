@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2018-05-10T00:00:05+02:00"
-description = "Announcement"
+description = "Integration partnership to connect video and contact center channels"
 draft = false
 tags = ["partnership","videortc","news"]
 title = "Xenialab and Interactive Powers announce Integration Partnership"

@@ -1,7 +1,7 @@
 +++
 categories = ["socials"]
 date = "2017-06-16T00:20:05+02:00"
-description = "Social Networks"
+description = "Follow Interactive Powers on Twitter for news on RTC and IVR"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers"]
 title = "Follow us on Twitter"

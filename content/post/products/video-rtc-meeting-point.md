@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-27T09:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC Meeting Point: secure online meetings with OAuth sign-in"
 draft = false
 tags = ["videortc","webrtc"]
 title = "Video RTC · Meeting Point"

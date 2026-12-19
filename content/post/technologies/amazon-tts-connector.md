@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2019-09-03T12:00:00+01:00"
-description = "Text-to-Speech"
+description = "Text-to-speech connector for Smart IVR with lifelike neural voices"
 draft = false
 tags = ["ivr","tts","speech","api","amazon", "aws"]
 title = "Amazon Polly TTS connector"

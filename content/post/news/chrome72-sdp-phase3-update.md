@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2019-02-02T16:00:00+02:00"
-description = "Technology Update"
+description = "Chrome 72 switches to Unified Plan SDP: what changes for WebRTC"
 draft = false
 tags = ["chrome","videortc","webrtc","rtc"]
 title = " Unified Plan SDP format released in Chrome 72+ "

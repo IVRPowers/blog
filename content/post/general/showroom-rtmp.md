@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-09-21T15:00:42+02:00"
-description = "Request your demo"
+description = "Request a demo of the Video RTC Gateway (RTMP) in our showroom"
 draft = false
 tags = ["ivrpowers","showroom"]
 title = "Showroom · Video RTC Gateway (RTMP)"

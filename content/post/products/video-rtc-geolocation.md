@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-12-27T09:00:00+02:00"
-description = "Key Feature"
+description = "Geolocation: see where a caller is connecting from during a call"
 draft = false
 tags = ["videocall","rtc","business"]
 title = "Video RTC · Geolocation"

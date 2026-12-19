@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-12-15T12:00:00+02:00"
-description = "Release Note"
+description = "Safari audio fix, app target options and realtime connection fixes"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Web ACD v1.4.2"

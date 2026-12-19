@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-09-29T13:02:33+02:00"
-description = "Benefits from Digitalisation"
+description = "Why digitalization opens new opportunities for contact centers"
 draft = false
 tags = ["omnichannel","contactcenter","custexp","videortc"]
 title = "Digital Transformation: Doors of Opportunity for Contact Centers"

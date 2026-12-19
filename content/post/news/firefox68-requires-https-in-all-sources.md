@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2019-07-23T20:00:00+02:00"
-description = "Technology Update"
+description = "Firefox 68 requires HTTPS for WebRTC camera and microphone access"
 draft = false
 tags = ["firefox","videortc","webrtc","rtc"]
 title = "Security improvement for WebRTC in Firefox 68"

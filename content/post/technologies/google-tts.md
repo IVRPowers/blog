@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-04-10T09:30:00+01:00"
-description = "Cloud Speech API"
+description = "A cloud text-to-speech API with natural voices for IVR services"
 draft = false
 tags = ["text-to-speech","ivr","tts","speech"]
 title = "Google Text-to-Speech"

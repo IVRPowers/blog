@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2020-06-02T20:00:00+02:00"
-description = "Healthcare Trends"
+description = "How the pandemic is changing doctor visits for good"
 draft = false
 tags = ["health","videocall","telehealth","covid19"]
 title = "How COVID-19 pandemic is changing doctor visits."

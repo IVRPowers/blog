@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2021-05-06T20:20:00+02:00"
-description = "Video Communications"
+description = "How video resolution and adaptive bandwidth shape video call quality"
 draft = false
 tags = ["webrtc", "rtc", "video", "videortc"]
 title = "Video RTC · Screen Resolution"

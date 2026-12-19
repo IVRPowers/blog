@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-06-20T16:00:00+02:00"
-description = "New Solution"
+description = "Virgo Business: simple, secure video calls for any business"
 draft = false
 tags = ["solution","rtc","business"]
 title = "Virgo Business"

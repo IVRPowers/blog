@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2019-02-02T14:00:00+02:00"
-description = "Interacciones Digitales"
+description = "Interactive Powers launches its Spanish-language website"
 draft = false
 tags = ["ivrpowers", "startup"]
 title = "Follow us at our Spanish Website!"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-04T12:00:00+02:00"
-description = "Technology Update"
+description = "Which web browsers support Video RTC in 2020"
 draft = false
 tags = ["webrtc","videortc", "safari", "apple"]
 title = "Video RTC · Web Browsers support in 2020!"

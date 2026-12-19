@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2019-01-02T20:00:00+02:00"
-description = "Technology News"
+description = "A major browser moves to Chromium: what it means for WebRTC"
 draft = false
 tags = ["microsoft","webrtc","browser"]
 title = "Microsoft Edge moves to Chromium in 2019"

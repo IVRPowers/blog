@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2018-01-03T09:00:00+02:00"
-description = "Infografic"
+description = "Infographic: why customers now expect live chat support"
 draft = false
 tags = ["livechat","rtc","customerengagement","humaninteraction"]
 title = "101 Reasons Why You Need To Embrace Live Chat"

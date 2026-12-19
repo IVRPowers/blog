@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-02T00:19:05+02:00"
-description = "Video RTC"
+description = "E-commerce use cases: pre-sales and post-sales support over video"
 draft = false
 tags = ["videortc","ecommerce","businessstrategy","videoconferencing"]
 title = "E-commerce · Business Cases"

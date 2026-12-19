@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2017-08-22T09:00:00+02:00"
-description = "Customer Engagement"
+description = "How to add new channels to a contact center without disruption"
 draft = false
 tags = ["videortc", "custexp","businessstrategy","contactcenter"]
 title = "How to introduce New Channels into a Contact Center"

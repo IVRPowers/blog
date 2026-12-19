@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2018-01-22T19:00:00+02:00"
-description = "Interoperability"
+description = "Add video to your existing contact center, whatever platform you run"
 draft = false
 tags = ["videortc","contactcenter"]
 title = "Adding Video RTC to your existing Contact Center"

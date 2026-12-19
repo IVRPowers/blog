@@ -4,7 +4,7 @@ date = "2023-10-03T13:00:00+02:00"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "VideoRTC.js (API) v4.2.0"
-description = "Audio output devices detection and new device methods in SplitClient"
+description = "Audio output detection and new device methods in SplitClient"
 image = "/postimages/updates/ivrpowers-posts-01.101.jpeg"
 comments = true
 +++

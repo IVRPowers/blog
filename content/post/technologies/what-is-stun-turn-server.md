@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-07-10T09:00:05+02:00"
-description = "Technology Definition"
+description = "What STUN and TURN servers do in real-world WebRTC connections"
 draft = false
 tags = ["webrtc", "rtc", "videortc", "security"]
 title = "What is a STUN/TURN Server?"

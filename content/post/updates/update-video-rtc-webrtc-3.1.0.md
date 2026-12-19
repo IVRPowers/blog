@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-01-17T09:00:00+02:00"
-description = "Release Note"
+description = "File and screen sharing in the webclient, and auto-recording for SPLIT"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v3.1"

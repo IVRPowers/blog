@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2020-11-17T20:00:00+02:00"
-description = "Live Communications"
+description = "Ports and network requirements for Video RTC and Mobile SDKs"
 draft = false
 tags = ["support","videortc","rtc","webrtc","acd"]
 title = "Network Connectivity Requirements"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-06-13T11:22:18+02:00"
-description = "Video Real-Time Communications"
+description = "Video RTC: a gateway that connects WebRTC, RTMP and SIP endpoints"
 draft = false
 tags = ["videortc","rtc","webrtc","rtmp", "ivrpowers"]
 title = "Know our Products: Video RTC"

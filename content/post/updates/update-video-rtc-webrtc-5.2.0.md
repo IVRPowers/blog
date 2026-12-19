@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2023-10-03T12:00:00+02:00"
-description = "Release Note"
+description = "Picture-in-picture, in-call device selection and webclient reconnection"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v5.2.0"

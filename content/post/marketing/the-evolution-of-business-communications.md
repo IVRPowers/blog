@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2021-11-17T00:12:00+02:00"
-description = "Leading companies have a wholeness approach about how to communicate better with customers across their processes"
+description = "How business communications evolved and how to measure what they're worth"
 draft = false
 tags = ["acd","ivr","rtc"]
 title = "The Evolution of Business Communications"

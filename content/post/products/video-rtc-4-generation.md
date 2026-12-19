@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2019-03-12T22:00:00+02:00"
-description = "Rebuild your customer interactions"
+description = "Video RTC 4.0: the fourth generation of our real-time video platform"
 draft = false
 tags = ["rtc","videortc"]
 title = "Video RTC 4.0"

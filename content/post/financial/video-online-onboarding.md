@@ -1,7 +1,7 @@
 +++
 categories = ["financial"]
 date = "2017-06-30T13:13:32+02:00"
-description = "The Next Revolution for Banking & Services"
+description = "Open an account in minutes with video onboarding and remote identity checks"
 draft = false
 tags = ["businessstrategy","rtc","icarvision","videochat","livechat"]
 title = "Video Online Onboarding"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2022-09-08T12:00:00+02:00"
-description = "Release Note"
+description = "New Video ID use case, QR codes in the webclient and virtual backgrounds"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v5.1.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2017-07-13T10:34:40+02:00"
-description = "Customer Engagement"
+description = "Why digital transformation is no longer optional for contact centers"
 draft = false
 tags = ["custexp","businessstrategy","contactcenter"]
 title = "Contact Centers: Digital Transformation, is not an Option"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-02-18T00:20:05+02:00"
-description = "Release Note"
+description = "Smart IVR 2.0: new SIP connect and HTTP/MRCP speech engines"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.0"

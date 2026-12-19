@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-12-17T18:00:00+02:00"
-description = "Live Communications"
+description = "How to automate, extend and integrate your business chat channel"
 draft = false
 tags = ["livechat", "businessstrategy", "cx", "custexp"]
 title = "What about your Chat channel automation, extension and integration?"

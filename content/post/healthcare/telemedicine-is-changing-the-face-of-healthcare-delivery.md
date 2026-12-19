@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2020-05-10T22:00:00+02:00"
-description = "Telehealth Trends"
+description = "How telemedicine changed healthcare delivery during the pandemic"
 draft = false
 tags = ["health","videocall","livechat","telehealth","covid19"]
 title = "Telemedicine is changing the face of Healthcare delivery during the Pandemic."

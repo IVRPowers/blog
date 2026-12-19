@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-06-12T00:20:05+02:00"
-description = "Technology Definition"
+description = "What an IVR is and how it handles calls with voice and keypad input"
 draft = false
 tags = ["ivr","rtc"]
 title = "What is IVR?"

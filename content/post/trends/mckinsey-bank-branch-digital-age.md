@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-07-25T11:30:18+02:00"
-description = "Market Trend"
+description = "The bank branch in the digital age: more self-service, fewer tellers"
 draft = false
 tags = ["trend","rtc"]
 title = "McKinsey: Banks branch in the Digital Age"

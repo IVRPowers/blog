@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-03-07T15:00:00+01:00"
-description = "Video Communications Trends"
+description = "Test the device and network before a support video call starts"
 draft = false
 tags = ["rtc","video","cctr","videortc"]
 title = "Testing device and network conditions before making Video Calls in Customer Support or Customer Service"

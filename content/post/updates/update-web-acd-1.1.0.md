@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-10-28T12:00:00+02:00"
-description = "Release Note"
+description = "Basic CDR reports, DTMF from the phone and transfers between agents"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.1.0"

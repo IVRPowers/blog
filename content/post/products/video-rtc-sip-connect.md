@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-29T10:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC SIP Connect: link WebRTC or RTMP to SIP telephony"
 draft = false
 tags = ["videortc","webrtc"]
 title = "Video RTC · SIP Connect"

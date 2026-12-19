@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2021-11-16T00:00:05+02:00"
-description = "Technology Definition"
+description = "What a PBX is and how it switches calls inside a company"
 draft = false
 tags = ["pbx"]
 title = "What is PBX?"

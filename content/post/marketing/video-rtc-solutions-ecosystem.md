@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-07-19T00:18:00+02:00"
-description = "Roadmap 2020"
+description = "Video RTC solutions roadmap 2020: video beyond the contact center"
 draft = false
 tags = ["rtc","videortc","cx","webrtc"]
 title = "Video RTC Solutions Ecosystem"

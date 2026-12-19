@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-06T00:20:30+02:00"
-description = "Use Case"
+description = "Scheduled video calls to connect a remote workforce face to face"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Scheduled Video Calling"

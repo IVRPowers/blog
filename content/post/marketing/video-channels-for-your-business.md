@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-16T00:20:30+02:00"
-description = "Key Solutions"
+description = "Voice, video, chat and sharing tools in one set of video channels"
 draft = false
 tags = ["rtc","videortc","pbx","ivr","videocall"]
 title = "Video Channels for your Business"

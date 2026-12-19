@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-09-04T22:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC API Framework: core functions for web and mobile video apps"
 draft = false
 tags = ["videortc","webrtc","api","sdk"]
 title = "Video RTC · API Framework"

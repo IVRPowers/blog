@@ -4,7 +4,7 @@ date = "2021-12-16T13:00:00+02:00"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.5.0"
-description = "New replaceVideo action for Videocall and Videoroom"
+description = "New replaceVideo action for the Videocall and Videoroom modules"
 image = "/postimages/updates/ivrpowers-posts-01.101.jpeg"
 comments = true
 +++

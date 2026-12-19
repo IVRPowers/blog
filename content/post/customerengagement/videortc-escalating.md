@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2019-03-19T20:00:00+01:00"
-description = "Live Communications"
+description = "Escalating: move from chat to voice to video in the same session"
 draft = false
 tags = ["videortc","webrtc","custexp"]
 title = "Video RTC · Escalating"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2023-11-07T12:00:00+02:00"
-description = "Release Note"
+description = "Latest Calls view, max attention time per queue and 12 new locales"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.15.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-08-01T10:04:37+02:00"
-description = "Technology Security"
+description = "The security features built into WebRTC, explained"
 draft = false
 tags = ["security","webrtc","dtls","srtp","data","voip"]
 title = "WebRTC built-in Security Features"

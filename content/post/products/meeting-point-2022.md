@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2022-06-17T21:00:00+02:00"
-description = "New Solution"
+description = "Simple, private multi-party video meetings with co-browsing for agents"
 draft = true
 tags = ["solution","rtc","business"]
 title = "Meeting Point"

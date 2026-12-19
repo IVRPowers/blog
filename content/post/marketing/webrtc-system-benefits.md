@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2017-06-29T00:20:05+02:00"
-description = "Technology Trend"
+description = "What a WebRTC system brings to companies and their users"
 draft = false
 tags = ["webrtc","rtc"]
 title = "The Benefits of a WebRTC System"

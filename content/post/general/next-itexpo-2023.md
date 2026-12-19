@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2023-02-13T20:00:00+02:00"
-description = "Next #TechSuperShow"
+description = "Meet Interactive Powers at ITEXPO 2023 in Fort Lauderdale, February 15"
 draft = false
 tags = ["ivrpowers","marketing","miami","TechSuperShow"]
 title = "ITEXPO 2023"

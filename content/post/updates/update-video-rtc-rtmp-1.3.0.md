@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-01-08T00:20:05+02:00"
-description = "Release Note"
+description = "Agent webphone defaults, larger default video and use case cleanup"
 draft = false
 tags = ["rtmp","rtc", "ivrpowers","changelog"]
 title = "Video RTC (RTMP) v1.3"

@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare"]
 date = "2017-07-18T11:31:50+02:00"
-description = "Robots and Video Conferences are Arriving to Hospitals"
+description = "From letters to video: how telehealth is reaching hospitals"
 draft = false
 tags = ["healthcare","mhealth","telehealth","rtc","videoconferencing"]
 title = "Telehealth: When Technology Meets Medicine"

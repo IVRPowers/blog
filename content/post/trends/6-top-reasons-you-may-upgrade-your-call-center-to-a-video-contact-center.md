@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-02-19T19:00:00+01:00"
-description = "Video Communications Trends"
+description = "Six reasons to upgrade your call center to a video contact center"
 draft = false
 tags = ["cctr","video contact center","call center"]
 title = "Top 6 reasons you should upgrade your Call Center to a Video Contact Center"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-02-03T00:20:00+02:00"
-description = "Release Note"
+description = "Support for the data element, record timeouts and TTS fixes"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.1"

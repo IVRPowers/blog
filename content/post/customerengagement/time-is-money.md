@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-07-12T12:04:07+02:00"
-description = "Make a Difference Saving Customer's Time"
+description = "Saving customers time and effort as a driver of customer experience"
 draft = false
 tags = ["custexp","businessstrategy","marketing","customerengagement","voiceofthecustomer"]
 title = "Time is Money on Customer Experience"

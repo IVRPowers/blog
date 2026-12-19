@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2018-11-15T20:00:00+01:00"
-description = "11th Freak Conferences Anniversary"
+description = "Thank you, VoIP2Day 2018: recap of our talk on CPaaS for VoIP"
 draft = false
 tags = ["ivrpowers","cpaas","voip2day","businesstrends"]
 title = "Thank you, VoIP2Day 2018!"

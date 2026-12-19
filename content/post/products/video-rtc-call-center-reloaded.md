@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-12-27T00:00:00+02:00"
-description = "Solution Reloaded"
+description = "Web ACD Call Center: a browser-based video call center"
 draft = true
 tags = ["solution","rtc","business"]
 title = "Web ACD · Call Center"

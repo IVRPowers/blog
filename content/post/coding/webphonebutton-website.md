@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2017-10-11T11:30:24+02:00"
-description = "Coding"
+description = "Tutorial: add a web phone button to your website"
 draft = false
 tags = ["webphone","code","videortc"]
 title = "How to Add a Webphone Button in your Website"

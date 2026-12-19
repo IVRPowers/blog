@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-07-17T10:44:29+02:00"
-description = "Digital Transformation Trends"
+description = "Younger customers avoid phone calls: what that means for service"
 draft = false
 tags = ["marketing","videochat","livechat","businesstrends","humaninteraction"]
 title = "Millennials don't Phone Anymore!"

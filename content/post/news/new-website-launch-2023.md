@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2023-01-28T11:00:00+02:00"
-description = "Announcement"
+description = "Interactive Powers launches its new website"
 draft = false
 tags = ["website","news"]
 title = "New Website Launch: Interactive Powers unveils state-of-the-art technology solutions"

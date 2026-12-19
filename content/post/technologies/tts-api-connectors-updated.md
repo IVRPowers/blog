@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2019-09-08T12:00:00+01:00"
-description = "Text-to-Speech"
+description = "Updated text-to-speech connectors for natural speech in Smart IVR"
 draft = false
 tags = ["ivr","tts","speech","api","google", "amazon", "microsoft"]
 title = "TTS-API connectors updated!"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-10-07T15:00:00+02:00"
-description = "Turnkey Solution"
+description = "Auto Dialer: send alerts and promotions to all your contacts at once"
 draft = false
 tags = ["turnkey", "ivr","voicexml"]
 title = "Voice Broadcast · Auto Dialer"

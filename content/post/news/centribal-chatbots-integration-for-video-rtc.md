@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2021-08-27T10:00:00+02:00"
-description = "Announcement"
+description = "Chatbot integration for Video RTC: from bot to live agent in one session"
 draft = false
 tags = ["chatbot","partnership","videortc","videocall","news"]
 title = "Centribal Chatbot integration for Video RTC"

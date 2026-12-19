@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-10-07T20:00:00+02:00"
-description = "Forget technology, it's about business."
+description = "Cloud-hosted turnkey solutions: start quickly with no IT requirements"
 draft = false
 tags = ["turnkey", "ivr", "rtc","ivrpowers"]
 title = "Cloud Hosting: Turnkey Solutions"

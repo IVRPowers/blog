@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2018-07-29T20:00:00+02:00"
-description = "Data Protection"
+description = "How we updated our terms, privacy and cookie policies for GDPR"
 draft = false
 tags = ["data","gdpr"]
 title = "Interactive Powers and GDPR"

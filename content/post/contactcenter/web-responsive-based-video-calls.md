@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-23T13:00:01+02:00"
-description = "Video CC"
+description = "Browser-based video calls: no apps, downloads or sign-up for customers"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "Web Responsive based Video Calls"

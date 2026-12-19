@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-29T09:45:37+01:00"
-description = "Video RTC"
+description = "Benefits of real-time video for retail customer experience"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Retail · Benefits"

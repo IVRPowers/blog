@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-18T10:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC File Sharing: send and receive documents during a call"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC · File Sharing"

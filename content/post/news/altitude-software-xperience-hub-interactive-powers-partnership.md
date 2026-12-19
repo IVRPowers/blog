@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2020-05-02T09:00:05+02:00"
-description = "Announcement"
+description = "Five years of partnership bringing video into an omnichannel contact center"
 draft = false
 tags = ["partnership","videortc","news"]
 title = "Altitude Software and Interactive Powers celebrate more than 5 years of Video interactions"

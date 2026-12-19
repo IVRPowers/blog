@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-01-21T21:00:00+02:00"
-description = "Technology Update"
+description = "How to make WebRTC video calls on iOS with VideoRTC.js"
 draft = false
 tags = ["webrtc","videortc", "ios", "apple"]
 title = "Calling with WebRTC on iOS"

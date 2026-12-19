@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2021-02-09T18:00:00+02:00"
-description = "Technology Trend"
+description = "WebRTC brings voice, video and data to any browser with no plugins"
 draft = false
 tags = ["webrtc","businessstrategy", "marketing"]
 title = "WebRTC: Open Standard Technology for Browsers"

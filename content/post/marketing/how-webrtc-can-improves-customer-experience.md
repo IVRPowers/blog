@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-08-28T10:00:00+02:00"
-description = "Customer Engagement"
+description = "How WebRTC channels improve customer service"
 draft = false
 tags = ["webrtc","videortc","businessstrategy"]
 title = "How WebRTC improves your Customer Experience"

@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-27T11:30:18+02:00"
-description = "Market Trend"
+description = "Deep learning visual recognition beats human accuracy for the first time"
 draft = false
 tags = ["trend","videoid"]
 title = "The Economist: Visual Recognition with 'Deep Learning' is suparsing Humans for First Time"

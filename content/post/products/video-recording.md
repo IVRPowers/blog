@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-01-11T15:00:00+02:00"
-description = "Cloud Storage for Later Playback."
+description = "Archive video call recordings in the cloud as MP4 or separate files"
 draft = false
 tags = ["cpaas", "saas", "cloud","videortc","webrtc"]
 title = "Cloud Storage · Video Recording"

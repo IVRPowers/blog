@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2023-02-15T20:00:00+02:00"
-description = "Live Communications"
+description = "Why a video channel is becoming a must in the contact center"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "vcc"]
 title = "Revolutionize your Customer Experience (CX) introducing a Video Contact Center"

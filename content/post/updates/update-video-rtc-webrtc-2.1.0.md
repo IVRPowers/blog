@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2017-06-19T00:20:05+02:00"
-description = "Release Note"
+description = "Snapshots, autoclose and quality selector for SPLIT and webclient"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v2.1"

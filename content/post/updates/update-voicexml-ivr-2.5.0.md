@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2021-11-29T00:20:00+02:00"
-description = "Release Note"
+description = "NLU voice recording, max NLU duration and PJSIP support"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.5"

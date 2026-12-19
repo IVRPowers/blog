@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-02-29T18:00:00+02:00"
-description = "Conversational AI"
+description = "Build a voicebot IVR for your existing PBX with a conversational AI engine"
 draft = false
 tags = ["ivr","voicebot","custexp","AI"]
 title = "How to connect DialogFlow to your PBX?"

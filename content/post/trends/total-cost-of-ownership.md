@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-10-31T22:00:00+01:00"
-description = "Video RTC"
+description = "Total cost of ownership when deploying real-time video solutions"
 draft = false
 tags = ["videortc","trends","tco"]
 title = "Total Cost of Ownership"

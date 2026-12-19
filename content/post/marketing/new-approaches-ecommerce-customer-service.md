@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2017-06-20T12:46:41+02:00"
-description = "A Better Customer Experience"
+description = "New ways to deliver customer service in e-commerce"
 draft = false
 tags = ["custexp","businessstrategy", "startup", "cx", "ecommerce"]
 title = "New Approaches on Ecommerce Customer Service"

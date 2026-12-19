@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-16T00:18:30+02:00"
-description = "Partnership"
+description = "Chatbot integration that hands the conversation to a video agent"
 draft = false
 tags = ["chatbot","videortc","videocall"]
 title = "Centribot Chatbot with Video Calling integration"

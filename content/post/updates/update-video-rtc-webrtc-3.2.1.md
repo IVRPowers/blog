@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-06-10T12:00:00+02:00"
-description = "Release Note"
+description = "Compatibility fix for Firefox 60 and later"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v3.2.1"

@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2017-09-01T11:59:22+02:00"
-description = "Coding"
+description = "Tutorial: build an HTML5 video call service with VideoRTC.js"
 draft = false
 tags = ["videocall","code","webrtc","videortc","rtc"]
 title = "How to Build a Videocall Service (WebRTC)"

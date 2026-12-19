@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-19T11:30:18+02:00"
-description = "Market Trend"
+description = "Children spend only 2% of their communication time on phone calls"
 draft = false
 tags = ["phone","businessstrategy", "marketing"]
 title = "Children 6-15: Proportion of time spent communicating (Phone Calls 2%)"

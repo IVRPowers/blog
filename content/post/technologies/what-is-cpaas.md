@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-06-10T01:00:00+02:00"
-description = "Cloud Hosting"
+description = "What CPaaS is and how it delivers communications from the cloud"
 draft = false
 tags = ["ivr","rtc","cloud","cpaas","saas"]
 title = "What is CPaaS?"

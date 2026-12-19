@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-02-01T12:00:00+02:00"
-description = "Release Note"
+description = "Compatibility fix for Videocall on Chrome 72 and later"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v2.5.1"

@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2017-12-18T10:18:15+01:00"
-description = "HTML/Javascript Code"
+description = "Code sample: detect whether a browser supports WebRTC"
 draft = false
 tags = ["videortc","webrtc","browser"]
 title = "How to detect if your Browser is WebRTC compliant?"

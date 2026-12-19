@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-10-09T10:45:02+02:00"
-description = "Voice Calls are Decreasing"
+description = "Voice calls are declining: the phone is no longer king in customer service"
 draft = false
 tags = ["mobilephone","voicecall","trend"]
 title = "In Real-Time Communications the Phone won't be the King anymore"

@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-10-10T12:16:22+02:00"
-description = "Efficiency and Cost Saving"
+description = "Four benefits of interactive kiosks with video at the point of sale"
 draft = false
 tags = ["kiosk","webrtc","custexp","businessstrategy","videochat"]
 title = "4 Key Benefits of Interactive Kiosks"

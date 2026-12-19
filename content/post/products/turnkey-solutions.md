@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-06-10T15:00:00+02:00"
-description = "Forget technology, it's about business."
+description = "Turnkey solutions: ready-to-use communications with no IT project"
 draft = false
 tags = ["turnkey", "ivr", "rtc","ivrpowers"]
 title = "Know our Products: Turnkey"

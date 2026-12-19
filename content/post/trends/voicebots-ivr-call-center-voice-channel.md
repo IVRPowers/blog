@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-07-13T10:00:00+01:00"
-description = "Artificial Intelligence"
+description = "Voicebots are set to complement and replace the classic IVR"
 draft = false
 tags = ["nlu","ivr","ia","contactcenter"]
 title = "Voicebots are the new IVR for Contact Centers"

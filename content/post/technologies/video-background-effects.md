@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2021-12-06T09:00:05+02:00"
-description = "Complementary Software"
+description = "Virtual backgrounds, extra cameras and chroma key for video agents"
 draft = false
 tags = ["video"]
 title = "Video Background Effects"

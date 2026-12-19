@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-03-11T15:00:00+01:00"
-description = "Live Communications"
+description = "Security and privacy risks of serving customers over messaging apps"
 draft = false
 tags = ["IM","livechat","whatsapp"]
 title = "Dangers of Instant Messaging apps for businesses: WhatsApp, Messenger, TikTok..."

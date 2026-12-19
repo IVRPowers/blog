@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-09-21T16:20:00+02:00"
-description = "Complementary Software"
+description = "Background blur for business video calls in Video RTC"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "videortc"]
 title = "Introducing Background Blur in Video RTC"

@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-09-20T12:50:49+02:00"
-description = "Cost Saving, Efficiency and Flexibility"
+description = "Three reasons to move your IVR and RTC services to the cloud"
 draft = false
 tags = ["cloud","saas","voicexml","rtc"]
 title = "3 Reasons to embrace Cloud Hosting"

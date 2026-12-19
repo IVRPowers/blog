@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-06-13T10:55:18+02:00"
-description = "Customer Engagement"
+description = "Beyond click-to-call: how to modernize the inbound phone channel"
 draft = false
 tags = ["cctr","businessstrategy", "rtc"]
 title = "Updating the Inbound Phone Channel"

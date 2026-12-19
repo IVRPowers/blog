@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-09-14T12:00:00+02:00"
-description = "Release Note"
+description = "VideoRTC.js can now work with the video gateway in multiple mode"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v2.5.0"

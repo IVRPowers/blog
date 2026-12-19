@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-24T19:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC Over Printing: your logo on video for multi-tenant services"
 draft = false
 tags = ["overprinting","videortc","webrtc"]
 title = "Video RTC · Over Printing"

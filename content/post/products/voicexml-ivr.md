@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-06-12T13:25:21+02:00"
-description = "Refining IVR with Software"
+description = "VoiceXML IVR: a software IVR platform built on open standards"
 draft = false
 tags = ["voicexml", "ivr", "ivrpowers"]
 title = "Know our Products: VoiceXML IVR"

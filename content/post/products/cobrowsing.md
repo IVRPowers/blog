@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-07-26T9:00:00+02:00"
-description = "New Solution"
+description = "CoBrowsing: agents help customers through a shared browser"
 draft = false
 tags = ["solution","rtc","business"]
 title = "CoBrowsing"

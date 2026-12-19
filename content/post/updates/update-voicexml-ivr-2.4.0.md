@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2021-07-19T00:20:00+02:00"
-description = "Release Note"
+description = "SRTP support, context for NLU recognition and NLU reliability fixes"
 draft = false
 tags = ["voicexml","ivr", "ivrpowers","changelog"]
 title = "Smart IVR v2.4"

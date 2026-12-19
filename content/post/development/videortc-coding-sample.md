@@ -1,7 +1,7 @@
 +++
 categories = ["Development"]
 date = "2017-08-28T09:00:00+02:00"
-description = "Video RTC · Development"
+description = "Step-by-step sample to build your own video call service"
 draft = true
 tags = ["api","code", "rtc"]
 title = "How to build your own Videocall service"

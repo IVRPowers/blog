@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-12-12T12:08:43+02:00"
-description = "Kiosks are a Growing Solution"
+description = "How WebRTC kiosks can improve the in-store experience"
 draft = false
 tags = ["kiosk","webrtc","custexp","businesstrategy"]
 title = "Is it Possible to Enhance In-store Experiences?"

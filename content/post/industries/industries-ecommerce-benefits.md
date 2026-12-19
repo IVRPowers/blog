@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-27T00:20:05+02:00"
-description = "Video RTC"
+description = "Benefits of live chat and video for e-commerce sales and support"
 draft = false
 tags = ["videortc","ecommerce","businessstrategy","videoconferencing"]
 title = "E-commerce · Benefits"

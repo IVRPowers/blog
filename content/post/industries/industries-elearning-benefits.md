@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-12-20T13:30:05+02:00"
-description = "Video RTC"
+description = "Benefits of e-learning by video: learn anywhere, when you need it"
 draft = false
 tags = ["videortc","elearning","videoconferencing"]
 title = "E-learning · Benefits"

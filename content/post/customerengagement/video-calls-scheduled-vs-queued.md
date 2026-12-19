@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-07-19T21:00:00+02:00"
-description = "Video Communications"
+description = "Scheduled vs queued video calls: why queueing is more productive"
 draft = false
 tags = ["rtc","videortc","voice","videocall", "webrtc"]
 title = "Video Calls · Scheduled vs Queued"

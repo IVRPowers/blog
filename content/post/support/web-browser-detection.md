@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2020-07-27T15:00:26+02:00"
-description = "WebRTC Testing"
+description = "Check whether your device and browser are ready for WebRTC"
 draft = false
 tags = ["support","videortc","webrtc"]
 title = "Device & Web Browser Detection"

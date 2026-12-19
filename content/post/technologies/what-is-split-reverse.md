@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-01T16:20:00+02:00"
-description = "Video Channel (Outbound)"
+description = "SPLIT Reverse: make video calls from your contact center to customers"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "What is SPLIT Reverse?"

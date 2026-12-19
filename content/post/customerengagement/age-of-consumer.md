@@ -2,7 +2,7 @@
 
 categories = ["Customerengagement"]
 date = "2017-07-06T14:08:06+02:00"
-description = "Dealing with Customer Empowerment"
+description = "Contact centers in the age of the empowered customer"
 draft = false
 tags = ["cctr","custexp","businessstrategy","branding","customerengagement","contactcenter"]
 title = "The Age of the Customer in Contact Centers"

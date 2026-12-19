@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2021-03-06T21:00:00+02:00"
-description = "Video Recording"
+description = "Scalable cloud storage for every video call recorded in your contact center"
 draft = false
 tags = ["cpaas", "recording", "cloud","videortc"]
 title = "REC Storage updated!"

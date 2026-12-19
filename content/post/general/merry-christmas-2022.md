@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2022-12-23T12:00:00+02:00"
-description = "Season Greetings"
+description = "Christmas 2022: thank you to our partners and customers"
 draft = false
 tags = ["marketing","ivrpowers"]
 title = "Merry Christmas!"

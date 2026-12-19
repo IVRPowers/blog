@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2017-11-29T11:35:05+01:00"
-description = "Video RTC"
+description = "Escalate from text to voice to video in three steps"
 draft = false
 tags = ["videortc","webrtc","custexp"]
 title = "Three Steps on Escalating Real-Time Communications: Text, Voice and Video"

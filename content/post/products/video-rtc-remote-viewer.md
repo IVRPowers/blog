@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-05-01T18:00:00+02:00"
-description = "Turnkey Solution"
+description = "Remote Viewer: add chat, file and screen sharing to any phone call"
 draft = false
 tags = ["rtc","videortc","turnkey"]
 title = "Video RTC · Remote Viewer"

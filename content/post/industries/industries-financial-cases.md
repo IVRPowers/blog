@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-22T10:48:58+02:00"
-description = "Video RTC"
+description = "Financial services use cases: expert advice and onboarding by video"
 draft = false
 tags = ["videortc","videoconferencing","businessstrategy"]
 title = "Financial Services · Business Cases"

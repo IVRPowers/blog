@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2019-03-27T00:01:00+02:00"
-description = "Digital Transformation Trends"
+description = "Younger generations see video calls as normal, not as a nuisance"
 draft = false
 tags = ["marketing","videochat","livechat","businesstrends","humaninteraction"]
 title = "Video calls are not an annoying feature for younger generations"

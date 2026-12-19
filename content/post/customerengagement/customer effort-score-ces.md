@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2022-02-01T08:00:00+02:00"
-description = "Video CC KPI"
+description = "What CES measures and how it differs between phone and video calls"
 draft = false
 tags = ["rtc","videocc","callcenter","kpi","contactcenter"]
 title = "Customer Effort Score (CES)"

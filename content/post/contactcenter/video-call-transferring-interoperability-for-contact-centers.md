@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2020-11-01T19:00:00+02:00"
-description = "Contact Center Evolution"
+description = "Transferring video calls between different contact center platforms"
 draft = false
 tags = ["videortc","contactcenter"]
 title = "Video Call Transferring Interoperability"

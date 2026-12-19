@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2022-05-24T15:00:26+02:00"
-description = "Showroom"
+description = "Demo Center for customers and partners deploying Video RTC"
 draft = false
 tags = ["demo","videortc","genesys","showroom"]
 title = "Video RTC for Genesys · Demo Center"

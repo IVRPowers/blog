@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2017-08-21T13:30:40+02:00"
-description = "Customer Engagement"
+description = "How WebRTC helps contact centers keep up with digital customers"
 draft = false
 tags = ["videortc", "custexp","businessstrategy","contactcenter"]
 title = "Improving the Contact Center with WebRTC"

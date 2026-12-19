@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-07-03T00:18:00+02:00"
-description = "Video RTC for Genesys"
+description = "Why video calls belong in the contact center queue, like voice"
 draft = false
 tags = ["rtc","contactcenter","cx","videortc"]
 title = "Video Calling: On Queue"

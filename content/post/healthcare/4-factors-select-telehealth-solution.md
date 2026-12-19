@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare","industries"]
 date = "2017-06-14T10:55:18+02:00"
-description = "Healthcare Industry"
+description = "Four factors to weigh when choosing a telehealth solution"
 draft = false
 tags = ["telehealth","healthcare", "rtc"]
 title = "4 Key factors to select a Telehealth Solution"

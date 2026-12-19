@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-09T10:09:17+02:00"
-description = "Biometrics Trends"
+description = "Biometrics: how your face is replacing passwords and PINs"
 draft = false
 tags = ["biometrics","mobility","businesstrends"]
 title = "The Next Step in Security: Your Face is Your Password"

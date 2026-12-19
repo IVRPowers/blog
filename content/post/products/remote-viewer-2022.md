@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2022-06-17T23:00:00+02:00"
-description = "New Solution"
+description = "Remote Viewer: agents and customers share screens or windows securely"
 draft = true
 tags = ["solution","rtc","business"]
 title = "Remote Viewer"

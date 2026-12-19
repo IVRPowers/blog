@@ -1,7 +1,7 @@
 +++
 categories = ["contact center"]
 date = "2020-01-28T18:00:00+02:00"
-description = "Customer Engagement"
+description = "How to connect your website directly to your contact center"
 draft = false
 tags = ["rtc","telephony","contactcenter","livechat","widget"]
 title = "How to connect your Website to a Contact Center?"

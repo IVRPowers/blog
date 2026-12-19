@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-31T11:00:16+02:00"
-description = "Business Cases"
+description = "How different industries use real-time video communications"
 draft = false
 tags = ["rtc","videortc"]
 title = "Video RTC · Industries"

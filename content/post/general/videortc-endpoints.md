@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-11-20T18:01:23+01:00"
-description = "Web Browsers, Mobile Devices, Interactive Kiosks"
+description = "Video RTC endpoints: web browsers, mobile devices and kiosks"
 draft = false
 tags = ["videortc","kiosks","mobile","browser"]
 title = "Video Real-Time Communications Endpoints"

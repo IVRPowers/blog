@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-12-18T18:00:00+02:00"
-description = "Live Communications Benefits"
+description = "Web chat vs live chat: differences and what to consider"
 draft = false
 tags = ["livechat", "businessstrategy", "cx", "custexp"]
 title = "Web Chat vs Live Chat"

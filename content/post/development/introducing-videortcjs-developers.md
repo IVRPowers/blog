@@ -1,7 +1,7 @@
 +++
 categories = ["Development"]
 date = "2017-06-28T00:30:56+02:00"
-description = "API Framework"
+description = "VideoRTC.js: our self-service JavaScript API for building video apps"
 draft = false
 tags = ["api","sdk", "rtc"]
 title = "Introducing VideoRTC.js for Developers"

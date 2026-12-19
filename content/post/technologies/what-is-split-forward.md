@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-01T10:00:00+02:00"
-description = "Video Channel (Inbound)"
+description = "SPLIT Forward: receive video calls from browsers in your contact center"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "What is SPLIT Forward?"

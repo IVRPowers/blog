@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2017-10-03T12:00:00+02:00"
-description = "Release Note"
+description = "Voice processor in Videoroom, session control methods and rate options"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v2.0.0"

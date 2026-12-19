@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2017-10-26T10:45:24+02:00"
-description = "Coding"
+description = "How the DataChannel works in VideoRTC.js, with a code sample"
 draft = false
 tags = ["datachannel","code","videortc","videocall"]
 title = "How it Works our Datachannel with VideoRTC.js"

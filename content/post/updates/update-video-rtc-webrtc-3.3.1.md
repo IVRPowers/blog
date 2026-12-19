@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2018-11-13T12:00:00+02:00"
-description = "Release Note"
+description = "Firefox 63 SDP fix and mobile layout improvements"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v3.3.1"

@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-04-08T09:00:00+01:00"
-description = "Video Communications Trends"
+description = "Video call onboarding for remote identity checks in financial services"
 draft = false
 tags = ["rtc","video","kyc","onboarding","videocall"]
 title = "Video Call Onboarding: A Powerful Tool for Financial Services"

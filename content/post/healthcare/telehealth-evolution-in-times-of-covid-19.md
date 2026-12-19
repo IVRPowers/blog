@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2020-05-13T22:00:00+02:00"
-description = "Telehealth Trends"
+description = "COVID-19 made virtual doctor visits the norm"
 draft = false
 tags = ["health","videocall","livechat","telehealth","covid19"]
 title = "COVID-19 is a Disruptive Event for Telehealth"

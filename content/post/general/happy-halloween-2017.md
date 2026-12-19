@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-10-31T20:40:07+02:00"
-description = "Season Greetings"
+description = "Halloween 2017 greetings from the Interactive Powers team"
 draft = false
 tags = ["marketing","ivrpowers", "startup"]
 title = "Happy Halloween!"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-12-19T20:20:00+02:00"
-description = "Complementary Software"
+description = "Open-source responsive widgets to add video calls with one script"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "videortc"]
 title = "Video RTC · Widgets"

@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2019-02-21T02:00:00+02:00"
-description = "Conversational IVR"
+description = "Getting started with a natural language engine for conversational IVR"
 draft = false
 tags = ["ivr","chatbot","cx","nlu"]
 title = "Getting Started with DialogFlow"

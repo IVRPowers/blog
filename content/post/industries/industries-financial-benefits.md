@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-12-01T08:00:58+02:00"
-description = "Video RTC"
+description = "Benefits of video banking: keep the human touch in digital service"
 draft = false
 tags = ["videortc","videoconferencing","businessstrategy"]
 title = "Financial Services · Benefits"

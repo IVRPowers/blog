@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-07-22T13:00:00+02:00"
-description = "Marketing"
+description = "Voice services face their biggest upgrade as people talk to machines"
 draft = false
 tags = ["ivr","rtc", "contactcenter", "trends"]
 title = "Voice Services are facing their biggest upgrade"

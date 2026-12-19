@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-02T00:20:05+02:00"
-description = "Video RTC"
+description = "Benefits of telehealth for patients, doctors and workflows"
 draft = false
 tags = ["videortc","telehealth","healthcare","videoconferencing"]
 title = "Healthcare · Benefits"

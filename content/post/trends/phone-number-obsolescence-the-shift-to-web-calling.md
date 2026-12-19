@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-04-09T15:00:00+01:00"
-description = "Live Communications"
+description = "From phone numbers to web calling: how customers now reach businesses"
 draft = false
 tags = ["rtc","phone","cctr","voip"]
 title = "Phone Number Obsolescence: The Shift to Web Calling"

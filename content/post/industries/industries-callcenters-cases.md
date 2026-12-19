@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-10-27T00:20:05+02:00"
-description = "Video RTC"
+description = "Call center use cases: a web button that connects customers by video"
 draft = false
 tags = ["videortc","callcenters","contactcenter","videoconferencing"]
 title = "Call Centers · Business Cases"

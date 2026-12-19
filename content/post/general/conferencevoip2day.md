@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-07-04T10:13:18+02:00"
-description = "VoIP2Day Keynote"
+description = "Our VoIP2Day 2017 keynote on video communications for contact centers"
 draft = false
 tags = ["ivrpowers","webrtc","videochat","livechat","businesstrends"]
 title = "The Value of Video Communication"

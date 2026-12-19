@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2019-10-06T20:00:00+02:00"
-description = "Artificial Intelligence"
+description = "Why training is the most important step in deploying a voicebot"
 draft = false
 tags = ["ivr","voicebot","custexp","AI"]
 title = "Don't forget to train your Voicebot"

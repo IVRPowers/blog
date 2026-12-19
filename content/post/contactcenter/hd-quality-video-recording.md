@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-23T18:00:01+02:00"
-description = "Video CC"
+description = "HD video calls and recording at contact center scale"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "HD Quality / Video Recording"

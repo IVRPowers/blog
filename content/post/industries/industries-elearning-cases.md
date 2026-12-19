@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-12-11T00:20:05+02:00"
-description = "Video RTC"
+description = "E-learning use cases: video-based learning at the point of need"
 draft = false
 tags = ["videortc","elearning","videoconferencing"]
 title = "E-learning · Business Cases"

@@ -1,7 +1,7 @@
 +++
 categories = ["healthcare"]
 date = "2017-07-08T10:00:53+02:00"
-description = "Healthcare Study"
+description = "Many doctor visits could be handled remotely: what the data says"
 draft = false
 tags = ["healthcare","mhealth", "telehealth"]
 title = "70 percent of all Doctor’s Office Visits are Unnecessary"

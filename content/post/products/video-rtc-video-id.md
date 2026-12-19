@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-09-01T09:52:47+02:00"
-description = "Product Data Sheet"
+description = "Video RTC Video ID: secure identity checks inside a video call"
 draft = false
 tags = ["videoid","api","rtc","biometric"]
 title = "Video RTC · Video ID"

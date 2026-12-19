@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2021-12-22T23:00:00+02:00"
-description = "Season Greetings"
+description = "Christmas 2021: a year of growth and video adoption across industries"
 draft = false
 tags = ["marketing","ivrpowers"]
 title = "Merry Christmas!"

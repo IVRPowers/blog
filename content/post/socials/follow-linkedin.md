@@ -1,7 +1,7 @@
 +++
 categories = ["socials"]
 date = "2017-06-27T12:40:31+02:00"
-description = "Social Networks"
+description = "Follow Interactive Powers on LinkedIn"
 draft = false
 tags = ["rtc", "ivr", "ivrpowers"]
 title = "Interactive Powers is on LinkedIn"

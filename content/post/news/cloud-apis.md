@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-11-06T12:19:05+02:00"
-description = "Efficiency and Cost Reduction"
+description = "How cloud APIs from major providers are changing business services"
 draft = false
 tags = ["cloud","apis","trend"]
 title = "The Cloud API Services Revolution"

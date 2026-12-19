@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-06-30T19:11:25+02:00"
-description = "Research Study"
+description = "Research: buyers are more honest over video than over text"
 draft = false
 tags = ["videortc","humaninteraction","honesty"]
 title = "Video gets more Honest Buyers than other Channels"

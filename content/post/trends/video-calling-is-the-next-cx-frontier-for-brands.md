@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-07-21T20:00:00+01:00"
-description = "Video RTC"
+description = "Video calling is the next customer experience frontier for brands"
 draft = false
 tags = ["videortc","trends","videocall","cx"]
 title = "Video Calling, is the next CX frontier for brands"

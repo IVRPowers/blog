@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-09-27T21:00:00+02:00"
-description = "Technology Update"
+description = "Video RTC now works on Safari 11 with WebRTC"
 draft = false
 tags = ["webrtc","videortc", "safari", "apple"]
 title = "Working on Safari 11 for Video RTC"

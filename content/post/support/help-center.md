@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2020-01-06T15:00:26+02:00"
-description = "No software works without support."
+description = "Help Center for customers and partners running our platforms"
 draft = false
 tags = ["support","videortc","smartivr"]
 title = "Help Center"

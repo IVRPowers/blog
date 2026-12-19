@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-01-15T20:23:11+01:00"
-description = "Digital Trends"
+description = "Contact center and customer experience trends for 2018"
 draft = false
 tags = ["custexp","webrtc","videoconferencing","contactcenter"]
 title = "Contact Centers and Customer Experience in 2018"

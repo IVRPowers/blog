@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-09-06T09:30:00+02:00"
-description = "Video Real-Time Communications"
+description = "Complementary Video RTC functions to match your business needs"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC · Complementary Functions"

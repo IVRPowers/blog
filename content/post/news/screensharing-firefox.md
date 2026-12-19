@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-11-10T11:46:54+01:00"
-description = "Technology Update"
+description = "Screen sharing now works in Firefox with no plugin"
 draft = false
 tags = ["screensharing","videortc","webrtc","rtc"]
 title = "Screen Sharing reloaded for Firefox"

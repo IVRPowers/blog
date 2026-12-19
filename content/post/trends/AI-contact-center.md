@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2018-01-02T21:00:00+01:00"
-description = "Artificial Intelligence"
+description = "How AI is set to take on more of the work in contact centers"
 draft = false
 tags = ["AI","contactcenter","custexp"]
 title = "AI in the Contact Center"

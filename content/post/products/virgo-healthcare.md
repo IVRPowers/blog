@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-05-16T15:00:00+02:00"
-description = "New Solution"
+description = "Virgo Healthcare: an accessible, secure video visit solution"
 draft = false
 tags = ["solution","rtc","healthcare"]
 title = "Virgo Healthcare"

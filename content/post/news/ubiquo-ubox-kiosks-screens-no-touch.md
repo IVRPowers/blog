@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2020-07-01T22:00:00+02:00"
-description = "Announcement"
+description = "Touchless kiosks that combine gesture control and live video calls"
 draft = false
 tags = ["partnership","videortc","news","kiosks"]
 title = "Ubiquo Ubox: No Touch Kiosks & Screens"

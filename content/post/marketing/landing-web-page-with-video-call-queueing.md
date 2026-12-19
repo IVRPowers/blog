@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2020-11-05T00:20:30+02:00"
-description = "Use Case"
+description = "Let landing page visitors reach a video agent in one click"
 draft = false
 tags = ["rtc","videortc","cx","webrtc","videocall"]
 title = "Landing Page with Video Call Queueing"

@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2021-02-04T13:00:00+02:00"
-description = "Release Note"
+description = "Video in the SIP module, replaceVideo for SPLIT and a new Videoroom event"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.4.0"

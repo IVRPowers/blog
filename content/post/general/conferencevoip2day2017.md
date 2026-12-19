@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-12-18T19:00:00+02:00"
-description = "VoIP2Day Keynote"
+description = "Keynote recap: cloud APIs and the future of voice over IP"
 draft = false
 tags = ["ivrpowers","webrtc","ivr","videortc","businesstrends"]
 title = "The Cloud API Revolution is Coming to VoIP"

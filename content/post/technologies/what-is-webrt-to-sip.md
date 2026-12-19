@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-02-03T10:00:00+02:00"
-description = "Audio Call (Inbound)"
+description = "WebRTC-to-SIP: receive browser audio calls in your contact center"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "split"]
 title = "What is WebRTC-to-SIP?"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2019-02-20T15:00:00+02:00"
-description = "Product Data sheet"
+description = "Natural language understanding in VoiceXML IVR"
 draft = true
 tags = ["voicexml","ivr"]
 title = "VoiceXML IVR · Natural Language"

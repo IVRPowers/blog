@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-08-12T18:00:00+01:00"
-description = "Complementary Service"
+description = "Connect customers to an agent with a PIN for video or co-browsing"
 draft = false
 tags = ["videortc","rtc"]
 title = "Video RTC · PIN Access"

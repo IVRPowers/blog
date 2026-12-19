@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2021-10-30T00:12:30+02:00"
-description = "Make calls from any Web Browser"
+description = "Click-to-call from any web browser, with no phone number needed"
 draft = false
 tags = ["webdialer","call","rtc","ivr"]
 title = "Web Dialer, Click-to-Call"

@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2021-01-12T09:42:42+02:00"
-description = "New update"
+description = "A conversational chatbot on our websites, with escalation to a live agent"
 draft = false
 tags = ["ivrpowers", "chatbot", "voicebot"]
 title = "Empowered Chatbot!"

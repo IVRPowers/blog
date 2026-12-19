@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-06-10T01:00:00+02:00"
-description = "Cloud Hosting"
+description = "What SaaS is and what it means for business communications"
 draft = false
 tags = ["ivr","rtc","cloud","cpaas","saas"]
 title = "What is SaaS?"

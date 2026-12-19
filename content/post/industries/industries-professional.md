@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-14T11:06:05+01:00"
-description = "VideoRTC"
+description = "How real-time video helps professional services serve clients online"
 draft = false
 tags = ["videortc","businessstrategy","marketing","videoconferencing"]
 title = "Professional Services · Industry"

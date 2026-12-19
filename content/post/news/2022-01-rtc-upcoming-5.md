@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2022-01-01T14:00:00+02:00"
-description = "Product Update"
+description = "Video RTC 5.0, the fifth generation of our video gateway, is coming"
 draft = false
 tags = ["rtc","videortc","webrtc","announcement"]
 title = "Upcoming Video RTC 5.0"

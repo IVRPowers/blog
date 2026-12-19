@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-23T15:00:01+02:00"
-description = "Video CC"
+description = "Hold, mute, transfer and record: voice call controls for video calls"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "Video Call Control / Transfer"

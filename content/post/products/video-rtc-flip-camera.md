@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-12-28T00:00:00+02:00"
-description = "Key Feature"
+description = "Flip Camera: switch cameras mid-call without hanging up"
 draft = false
 tags = ["solution","rtc","business"]
 title = "Video RTC · Flip Camera"

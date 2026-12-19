@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-21T23:00:00+02:00"
-description = "WebRTC Development"
+description = "Video RTC Mobile SDK: add WebRTC video calling to your mobile app"
 draft = false
 tags = ["rtc","videortc","development"]
 title = "Video RTC · Mobile SDK"

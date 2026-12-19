@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2019-02-09T10:00:00+02:00"
-description = "Product Update"
+description = "VoiceXML IVR 2.0 is coming: our biggest IVR release yet"
 draft = false
 tags = ["ivr","voicexml","announcement"]
 title = "Upcoming VoiceXML IVR 2.0"

@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2022-06-17T20:00:00+02:00"
-description = "Web Frontend Toolkit"
+description = "Five new features coming to Video RTC 5.x, starting with the Tester"
 draft = false
 tags = ["rtc","videortc"]
 title = "Five new features coming to Video RTC 5.x"

@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-12-04T11:06:32+01:00"
-description = "Video RTC"
+description = "Professional services use cases: legal and advisory sessions by video"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Professional Services · Business Cases"

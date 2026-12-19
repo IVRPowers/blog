@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2018-12-05T00:18:00+02:00"
-description = "Business Trend"
+description = "Why AI and omnichannel push IVR and RTC together in the contact center"
 draft = false
 tags = ["ivr","rtc","cx","cctr"]
 title = "The Merge of IVR and RTC into the Contact Center"

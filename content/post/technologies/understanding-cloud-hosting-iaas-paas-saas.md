@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-11-21T01:00:00+02:00"
-description = "Cloud Hosting"
+description = "IaaS, PaaS and SaaS: the three cloud models explained"
 draft = false
 tags = ["ivr","rtc","cloud","cpaas","saas","iaas","paas"]
 title = "Understanding Cloud Services: IaaS, PaaS, SaaS"

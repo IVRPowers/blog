@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-07-24T12:30:37+02:00"
-description = "Personalization, IoT, Cloud, Convergence and Omnichannel"
+description = "Personalization, IoT, cloud, convergence and omnichannel in CX"
 draft = false
 tags = ["businessstrategy","socialnetworking","iot","omnichannel","webrtc","contactcenter","custexp"]
 title = "5 Trends Impacting Customer Experience"

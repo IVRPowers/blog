@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2017-07-31T12:29:40+02:00"
-description = "Customer Experience"
+description = "Why the IVR is still central to an effective omnichannel strategy"
 draft = false
 tags = ["ivr","omnichannel","custexp","contactcenter"]
 title = "IVR plays a Key Role for an Effective Omnichannel Strategy"

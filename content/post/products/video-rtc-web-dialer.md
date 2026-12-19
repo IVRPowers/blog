@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-14T15:00:00+02:00"
-description = "Turnkey Solution"
+description = "Web Dialer: call your call center or PBX from any web browser"
 draft = false
 tags = ["rtc","videortc","turnkey"]
 title = "Video RTC · Web Dialer"

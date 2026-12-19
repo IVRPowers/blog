@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-07T13:44:41+01:00"
-description = "Video RTC"
+description = "How real-time video connects store and website sales in retail"
 draft = false
 tags = ["videortc","retail","videoconferencing"]
 title = "Retail · Industries"

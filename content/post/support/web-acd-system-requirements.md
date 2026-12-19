@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2021-10-29T12:00:00+02:00"
-description = "Live Communications"
+description = "Server, OS and network requirements to deploy Web ACD"
 draft = false
 tags = ["support","acd","callcenter"]
 title = "Web ACD: System Requirements"

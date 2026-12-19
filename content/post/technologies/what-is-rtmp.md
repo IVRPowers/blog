@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2017-06-14T00:19:54+02:00"
-description = "Technology Definition"
+description = "What RTMP is and how it carries audio, video and data in real time"
 draft = false
 tags = ["rtmp","rtc"]
 title = "What is RTMP?"

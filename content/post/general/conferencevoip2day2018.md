@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2019-01-13T19:00:00+02:00"
-description = "VoIP2Day Keynote"
+description = "Keynote recap: the key trends in communications platform as a service"
 draft = false
 tags = ["ivrpowers","cpaas","cloud","businesstrends"]
 title = "Communication Platform as a Service"

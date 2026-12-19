@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2023-02-24T15:00:00+01:00"
-description = "Live Communications"
+description = "Solid, picture or blur: why video agents need background effects"
 draft = false
 tags = ["rtc","video","cctr","video contact center"]
 title = "5 reasons to use Background Effects for Video Contact Center services"

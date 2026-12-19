@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2019-02-09T14:00:00+02:00"
-description = "Product Update"
+description = "Video RTC 4.0 is coming: a major update to our video platform"
 draft = false
 tags = ["rtc","videortc","webrtc","announcement"]
 title = "Upcoming Video RTC 4.0"

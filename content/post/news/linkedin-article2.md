@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-09-20T11:30:18+02:00"
-description = "An Easy Approach to Digital Shift"
+description = "The challenges and opportunities of the digital shift for businesses"
 draft = false
 tags = ["videortc","webrtc","api","businessstrategy"]
 title = "Businesses need to Face Digital Challenges"

@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-10-11T11:00:58+02:00"
-description = "Video RTC"
+description = "How video banking improves advice and service in financial services"
 draft = false
 tags = ["videortc","videoconferencing","businessstrategy"]
 title = "Financial Services · Industry"

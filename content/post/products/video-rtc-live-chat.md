@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-08-17T09:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC Live Chat: text messaging alongside voice and video"
 draft = false
 tags = ["videortc","webrtc", "rtc"]
 title = "Video RTC · Live Chat"

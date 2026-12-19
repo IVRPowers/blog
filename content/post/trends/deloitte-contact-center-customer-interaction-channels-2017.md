@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2017-08-24T11:30:18+02:00"
-description = "Market Trend"
+description = "Survey: voice share drops as digital channels grow in contact centers"
 draft = false
 tags = ["contactcenter","businessstrategy", "marketing"]
 title = "Deloitte: Global Contact Center Survey - Customer Interaction Channels 2017"

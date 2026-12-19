@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2018-07-07T15:00:00+02:00"
-description = "Turnkey Solution"
+description = "Video SPLIT: add face-to-face video to your existing call center"
 draft = true
 tags = ["rtc","videortc"]
 title = "Video RTC · Video SPLIT"

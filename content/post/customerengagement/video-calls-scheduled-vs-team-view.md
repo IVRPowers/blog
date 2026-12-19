@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-07-19T11:00:00+02:00"
-description = "Video Communications"
+description = "Scheduled video meetings vs a team view of who is available"
 draft = false
 tags = ["rtc","videortc","voice","videocall", "webrtc"]
 title = "Video Calls · Scheduled vs Team View"

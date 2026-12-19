@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2020-01-26T20:00:00+02:00"
-description = "Web Dialer, Videocall, Live Chat, Widgets"
+description = "Eight tips to integrate live chat into your website"
 draft = false
 tags = ["rtc","videortc","livechat", "webrtc","videocall"]
 title = "8 Tips for Live Chat integration in your Website."

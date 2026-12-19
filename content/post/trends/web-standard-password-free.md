@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-04-11T09:30:00+01:00"
-description = "Web Development Trend"
+description = "A new web standard for password-free sign-in"
 draft = false
 tags = ["web","security","password","videoid"]
 title = "New Web Browser Standard for an universal Password-free sign-in"

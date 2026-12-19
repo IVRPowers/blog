@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2018-08-16T10:00:00+02:00"
-description = "Coding & Debugging"
+description = "Set up log rotation to debug and monitor Video RTC"
 draft = false
 tags = ["debugging","code","videortc"]
 title = "Logging with Log Rotation"

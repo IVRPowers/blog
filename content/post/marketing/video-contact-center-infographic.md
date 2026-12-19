@@ -1,7 +1,7 @@
 +++
 categories = ["marketing"]
 date = "2021-01-26T00:18:30+02:00"
-description = "Infographic"
+description = "Infographic: 10 reasons to add video channels to your contact center"
 draft = false
 tags = ["call center","videortc","videocall"]
 title = "10 Reasons why you should add Video channels to your Contact Center (ES)"

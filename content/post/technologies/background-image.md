@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2020-10-25T20:20:00+02:00"
-description = "Complementary Software"
+description = "Replace the background with an image in Video RTC calls"
 draft = false
 tags = ["webrtc", "rtc", "cctr", "videortc"]
 title = "Introducing Background Image in Video RTC"

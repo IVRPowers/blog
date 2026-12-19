@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2020-08-13T12:00:00+02:00"
-description = "Release Note"
+description = "Security fix for a vulnerability in the SCTP module"
 draft = false
 tags = ["webrtc","rtc","ivrpowers","changelog"]
 title = "Video RTC (WebRTC) v4.2.1"

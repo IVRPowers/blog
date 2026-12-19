@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2017-11-04T20:00:00+02:00"
-description = "Next Telephony Event"
+description = "Meet Interactive Powers at VoIP2Day 2017, the 10th edition"
 draft = false
 tags = ["ivrpowers","businesstrends"]
 title = "VoIP2Day 2017: 10th Conferences Anniversary"

@@ -1,7 +1,7 @@
 +++
 categories = ["technologies"]
 date = "2018-08-05T01:00:00+02:00"
-description = "Technology Definition"
+description = "Screen sharing or co-browsing: differences and when to use each"
 draft = false
 tags = ["rtc","cloud","videortc"]
 title = "Screen Sharing or Co-Browsing?"

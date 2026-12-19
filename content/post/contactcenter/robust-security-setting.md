@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2022-01-23T16:00:01+02:00"
-description = "Video CC"
+description = "Encrypted video calls with session tokens and agent-side controls"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc","videocc"]
 title = "Robust Security Setting"

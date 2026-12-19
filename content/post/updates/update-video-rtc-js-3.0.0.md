@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2019-03-12T12:00:00+02:00"
-description = "Release Note"
+description = "API secret for gateway connections, aligned with Video RTC 4.x"
 draft = false
 tags = ["webrtc","rtc", "ivrpowers","changelog"]
 title = "VideoRTC.js (API) v3.0.0"

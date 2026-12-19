@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2017-09-05T10:00:00+02:00"
-description = "Product Data sheet"
+description = "Video RTC Pop-up Agent: add video to the agent desktop you already use"
 draft = false
 tags = ["popupagent","api","rtc"]
 title = "Video RTC · Pop-up Agent"

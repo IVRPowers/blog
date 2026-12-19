@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2023-12-01T12:00:00+02:00"
-description = "Release Note"
+description = "Remote database mode for the reporting worker"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.16.0"

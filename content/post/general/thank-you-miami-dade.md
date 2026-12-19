@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2020-12-01T09:00:00+02:00"
-description = "Thankfulness"
+description = "Interactive Powers receives the key to Miami-Dade County"
 draft = false
 tags = ["marketing","ivrpowers", "startup"]
 title = "Thank you Miami-Dade County!"

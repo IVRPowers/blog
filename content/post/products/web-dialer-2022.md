@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2022-06-17T22:00:00+02:00"
-description = "New Solution"
+description = "Web Dialer: browser calls from your website to your phone lines"
 draft = true
 tags = ["solution","rtc","business"]
 title = "Web Dialer"

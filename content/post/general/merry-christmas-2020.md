@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2020-12-21T16:00:00+02:00"
-description = "Season Greetings"
+description = "Christmas 2020: a hard year that proved the value of digital connection"
 draft = false
 tags = ["marketing","ivrpowers"]
 title = "Merry Christmas!"

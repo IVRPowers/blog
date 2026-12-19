@@ -1,7 +1,7 @@
 +++
 categories = ["customerengagement"]
 date = "2021-03-06T11:00:00+02:00"
-description = "Video Communications"
+description = "Charge scheduled video calls up front with an online payment integration"
 draft = false
 tags = ["rtc","videortc","voice","videocall", "webrtc"]
 title = "Video Calls · Online Payment"

@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2021-01-02T19:00:00+02:00"
-description = "Contact Center Evolution"
+description = "Add video to your existing contact center over SIP, keeping your platform"
 draft = false
 tags = ["videortc","contactcenter"]
 title = "Empowered Omnichannel with Video RTC"

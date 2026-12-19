@@ -1,7 +1,7 @@
 +++
 categories = ["support"]
 date = "2019-02-19T15:00:26+02:00"
-description = "Operating System Upgrade"
+description = "How to upgrade your Video RTC gateway from Debian 8 to Debian 9"
 draft = false
 tags = ["support","videortc"]
 title = "Video RTC 4.0: Ready for Debian 9"

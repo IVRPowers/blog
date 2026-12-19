@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2017-11-23T10:09:51+02:00"
-description = "The Path to an Omnichannel Model"
+description = "Integrating video into the contact center as part of omnichannel"
 draft = false
 tags = ["omnichannel","videortc","businessstrategy","custexp"]
 title = "Video Integration in the Contact Center"

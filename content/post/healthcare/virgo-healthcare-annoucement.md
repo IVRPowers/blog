@@ -1,7 +1,7 @@
 +++
 categories = ["trends"]
 date = "2020-05-13T20:00:00+02:00"
-description = "Announcement"
+description = "Virgo Healthcare: simple, secure video visits for doctors and patients"
 draft = false
 tags = ["health","videocall","livechat","telehealth","covid19"]
 title = "Times and habits have changed. Health and Safety are first. Simplicity and Speed too."

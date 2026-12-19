@@ -1,7 +1,7 @@
 +++
 categories = ["products"]
 date = "2020-05-12T15:00:00+02:00"
-description = "New Solution"
+description = "Remote Viewer: switch any phone call to web collaboration"
 draft = true
 tags = ["solution","rtc","business"]
 title = "Remote Viewer"

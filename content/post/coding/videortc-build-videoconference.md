@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2017-10-04T10:45:24+02:00"
-description = "Coding"
+description = "Tutorial: build your own HTML5 videoconference service"
 draft = false
 tags = ["videocall","code","videoconference","videortc"]
 title = "How to Build your Own Videoconference Service"

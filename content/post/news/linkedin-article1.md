@@ -1,7 +1,7 @@
 +++
 categories = ["news"]
 date = "2017-09-18T12:00:08+02:00"
-description = "New Digital Channels"
+description = "Digital natives are changing how customers reach the contact center"
 draft = false
 tags = ["contactcenter","webrtc","businessstrategy","omnichannel"]
 title = "Digital Revolution in the Contact Center"

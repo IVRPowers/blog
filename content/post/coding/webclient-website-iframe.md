@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2018-05-07T20:00:00+02:00"
-description = "Coding"
+description = "Tutorial: embed the webphone in your website with an iFrame"
 draft = false
 tags = ["webphone","code","videortc"]
 title = "How to insert a Webphone into an iFrame"

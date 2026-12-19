@@ -1,7 +1,7 @@
 +++
 categories = ["general"]
 date = "2018-10-11T20:00:00+02:00"
-description = "Next itSMF Event"
+description = "Meet Interactive Powers at itSMF VISION18 in Spain"
 draft = false
 tags = ["ivrpowers","businesstrends"]
 title = "VISION18: 13th edition itSMF National Congress"

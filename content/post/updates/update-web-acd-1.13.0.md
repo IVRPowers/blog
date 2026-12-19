@@ -1,7 +1,7 @@
 +++
 categories = ["updates"]
 date = "2022-07-06T12:00:00+02:00"
-description = "Release Note"
+description = "Call history on the phone, home page customization and trigger targets"
 draft = false
 tags = ["webacd","acd","ivrpowers","changelog"]
 title = "Web ACD v1.13.0"

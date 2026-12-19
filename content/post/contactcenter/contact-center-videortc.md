@@ -1,7 +1,7 @@
 +++
 categories = ["contactcenter"]
 date = "2017-09-19T12:36:01+02:00"
-description = "Benefits"
+description = "Does video fit in your contact center? Benefits and where to start"
 draft = false
 tags = ["videortc","contactcenter","custexp","rtc"]
 title = "Does VideoRTC fit in my Contact Center?"

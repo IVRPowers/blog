@@ -1,7 +1,7 @@
 +++
 categories = ["coding"]
 date = "2018-07-05T09:00:00+02:00"
-description = "Coding & Settings"
+description = "How to configure and customize the webclient by theme"
 draft = false
 tags = ["api","code", "rtc", "webclient","webrtc"]
 title = "How to configure and customise your Webclient"

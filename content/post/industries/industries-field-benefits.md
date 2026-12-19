@@ -1,7 +1,7 @@
 +++
 categories = ["industries"]
 date = "2017-11-30T12:45:48+01:00"
-description = "Video RTC"
+description = "Benefits of video for field services: faster fixes, remote experts"
 draft = false
 tags = ["videortc","videoconferencing"]
 title = "Field Services · Benefits"
