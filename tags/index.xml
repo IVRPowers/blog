@@ -6,7 +6,79 @@
     <description>Recent content in Tags on Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 17 Dec 2026 16:30:00 +0200</lastBuildDate><atom:link href="https://blog.ivrpowers.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>accessibility</title>
+      <link>https://blog.ivrpowers.com/tags/accessibility/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/accessibility/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>compliance</title>
+      <link>https://blog.ivrpowers.com/tags/compliance/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/compliance/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>contactcenter</title>
+      <link>https://blog.ivrpowers.com/tags/contactcenter/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/contactcenter/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>cx</title>
+      <link>https://blog.ivrpowers.com/tags/cx/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/cx/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>ivrpowers</title>
+      <link>https://blog.ivrpowers.com/tags/ivrpowers/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/ivrpowers/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>signlanguage</title>
+      <link>https://blog.ivrpowers.com/tags/signlanguage/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/signlanguage/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>split</title>
+      <link>https://blog.ivrpowers.com/tags/split/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/split/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>videortc</title>
+      <link>https://blog.ivrpowers.com/tags/videortc/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0200</pubDate>
+      
+      <guid>https://blog.ivrpowers.com/tags/videortc/</guid>
+      <description></description>
+    </item>
+    
     <item>
       <title>christmas</title>
       <link>https://blog.ivrpowers.com/tags/christmas/</link>
@@ -53,24 +125,6 @@
     </item>
     
     <item>
-      <title>ivrpowers</title>
-      <link>https://blog.ivrpowers.com/tags/ivrpowers/</link>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/ivrpowers/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>videortc</title>
-      <link>https://blog.ivrpowers.com/tags/videortc/</link>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/videortc/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>webphone</title>
       <link>https://blog.ivrpowers.com/tags/webphone/</link>
       <pubDate>Thu, 17 Dec 2026 10:00:00 +0200</pubDate>
@@ -94,33 +148,6 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/aiagents/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>compliance</title>
-      <link>https://blog.ivrpowers.com/tags/compliance/</link>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/compliance/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>contactcenter</title>
-      <link>https://blog.ivrpowers.com/tags/contactcenter/</link>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/contactcenter/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>cx</title>
-      <link>https://blog.ivrpowers.com/tags/cx/</link>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 -0600</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/cx/</guid>
       <description></description>
     </item>
     
@@ -589,15 +616,6 @@
       <pubDate>Mon, 29 Dec 2025 12:00:00 +0200</pubDate>
       
       <guid>https://blog.ivrpowers.com/tags/livechat/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>split</title>
-      <link>https://blog.ivrpowers.com/tags/split/</link>
-      <pubDate>Thu, 24 Jul 2025 12:00:00 +0200</pubDate>
-      
-      <guid>https://blog.ivrpowers.com/tags/split/</guid>
       <description></description>
     </item>
     
